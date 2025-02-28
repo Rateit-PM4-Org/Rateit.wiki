@@ -105,7 +105,19 @@ Die Qualität unserer Bewertungsplattform wird anhand der folgenden nicht-funkti
 
 Diese Qualitätsattribute stellen sicher, dass die Plattform auch über den Rahmen des Schulprojekts hinaus eine solide und nachhaltige Lösung bietet.
 
-___## 4. Bekannte Beschränkungen___
+## 4. Bekannte Beschränkungen
+
+In unserem PM4-Projekt gibt es mehrere wesentliche Einschränkungen, die bei der Entwicklung berücksichtigt werden müssen:
+
+* Zeitliche Begrenzung: Das Projekt wird innerhalb eines Semesters (14 Wochen) realisiert. Daher müssen alle wesentlichen Funktionen innerhalb dieses Zeitrahmens umgesetzt werden können.
+
+* Budget: Es stehen keine finanziellen Mittel zur Verfügung. Das bedeutet, dass ausschließlich kostenlose Technologien, Open-Source-Software und frei verfügbare Tools genutzt werden müssen.
+
+* Größe des Entwicklungsteams: Das Team besteht aus insgesamt 7 Mitgliedern. Die Aufgaben müssen effizient verteilt werden, um den Entwicklungsprozess innerhalb des knappen Zeitrahmens optimal zu gestalten.
+
+* Kompetenzprofil des Teams: Da alle Teammitglieder noch Studierende sind, sind die technologischen Kenntnisse begrenzt. Daher soll keine zu komplexe Technologie verwendet werden.
+
+Diese Beschränkungen beeinflussen maßgeblich die Architektur, die Technologieauswahl sowie den Umfang der ersten Version der Anwendung. Der Fokus liegt darauf, eine funktionale, minimalistische Lösung zu entwickeln, die innerhalb der gegebenen Rahmenbedingungen umsetzbar ist.
 
 ___## 5. Verwendete Prinzipien___
 
