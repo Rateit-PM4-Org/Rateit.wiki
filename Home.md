@@ -28,3 +28,42 @@
 
 ## 13. Entscheidungs-Logbuch
 
+
+# Basic requirements 
+
+## Home View
+
+### View
+
+- Folder/Category/Group
+- List of all Rits
+- Search
+- Filter
+
+### Actions
+
+- Add Button
+- Option to open Rit
+
+## Rit View
+
+### View
+
+- Image(s)
+- Title
+- Description/Details
+- Overall Rating
+
+### Actions
+
+- Edit Rit
+- Delete
+- Open Rating details
+- Overal Rating
+- Rating details (expandable)
+
+# Additional Features
+
+- Scan Products (coop, etc..) -> automatically create title, description, images etc.?
+- See rating of other sources (Rotten tomatoes..)
+- See ratings of friends on our platform
