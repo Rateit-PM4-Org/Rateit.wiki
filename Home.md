@@ -48,9 +48,62 @@ Während bestehende Plattformen wie Amazon, Yelp oder Trustpilot auf öffentlich
 
 * Menschen mit Allergien oder Unverträglichkeiten: um Produkte zu markieren, die gut verträglich waren, und solche, die vermieden werden sollten.
 
-___## 2. Ziele und Hauptfunktonen___
+## 2. Ziele und Hauptfunktionen
+### Zielsetzung der Plattform
+Unsere Bewertungsplattform verfolgt das übergeordnete Ziel, Nutzerinnen und Nutzern dabei zu helfen, fundierte Kaufentscheidungen basierend auf ihren eigenen Erfahrungswerten zu treffen. Die wichtigsten Ziele sind:
 
-___## 3. Qualitätsattribute___
+* Effiziente Entscheidungsfindung: Nutzerinnen und Nutzer können auf Basis früherer Bewertungen bessere Kaufentscheidungen treffen.
+
+* Benutzerfreundlichkeit: Die Plattform soll intuitiv und zeiteffizient gestaltet sein, sodass das Bewerten von Produkten mühelos erfolgt.
+
+* Strukturierte Datenverwaltung: Alle Bewertungen sind geordnet, leicht auffindbar und ermöglichen eine Langzeitübersicht über persönliche Präferenzen.
+
+* Flexibilität & Anpassbarkeit: Nutzerinnen und Nutzer können Kategorien und Filter individuell gestalten, um die Plattform optimal an ihre Bedürfnisse anzupassen.
+
+* Datenschutz & Kontrolle: Nutzerinnen und Nutzer entscheiden selbst, ob ihre Bewertungen privat bleiben oder mit anderen geteilt werden.
+
+### Wichtige Hauptfunktionen
+Um diese Ziele zu erreichen, stellt die Plattform folgende Kernfunktionen bereit:
+
+* Produktbewertungssystem: Produkte können über ein Sternebewertungssystem sowie mit individuellen Kommentaren und Notizen bewertet werden.
+
+* Barcode-/QR-Code-Scan: Durch das Scannen eines Produktcodes lassen sich Produkte schnell hinzufügen und bewerten.
+
+* Filter- und Suchoptionen: Bewertungen lassen sich nach Datum, Bewertung, Produktkategorie oder individuellen Notizen durchsuchen und sortieren.
+
+* Erstellung eigener Produktlisten: Nutzerinnen und Nutzer können ihre Bewertungen in Kategorien oder Listen gruppieren (z. B. „Lieblingsweine“, „Beste Kaffeealternativen“).
+
+* Verlaufs- und Vergleichsfunktion: Die Plattform speichert frühere Bewertungen, sodass Produkte über einen längeren Zeitraum hinweg verglichen werden können.
+
+* Integration mit externen Quellen: Ergänzung der persönlichen Bewertungen mit externen Daten (z. B. Produktrezensionen von Onlineshops).
+
+* Statistische Einblicke: Nutzerinnen und Nutzer können analysieren, welche Kategorien sie am häufigsten bewerten und welche Produkte sich als besonders positiv oder negativ erwiesen haben.
+
+Mit diesen Funktionen ermöglicht unsere Plattform eine strukturierte und personalisierte Bewertungsumgebung, die hilft, bewusster und informierter einzukaufen.
+
+### Wann ist es ein Erfolg? Welche quantifizierbaren Ziele müssen erreicht werden?
+_TBD_ (Da müemer nomel zämä diskutiere :))
+
+## 3. Qualitätsattribute
+Die Qualität unserer Bewertungsplattform wird anhand der folgenden nicht-funktionalen Anforderungen sichergestellt:
+
+* Benutzerfreundlichkeit: Die Anwendung soll eine intuitive und einfache Bedienung bieten. Nutzerinnen und Nutzer sollen ohne lange Einarbeitung in der Lage sein, Produkte schnell zu bewerten und zu durchsuchen.
+
+* Leistungsfähigkeit: Die Plattform soll auch bei einer großen Anzahl von Bewertungen performant bleiben **_(genaue Zahl für Messbarkeit TBD)_**
+
+* Skalierbarkeit: Da die Plattform langfristig erweitert werden kann, muss die Architektur so gestaltet sein, dass sie eine steigende Anzahl an Nutzerinnen und Nutzer sowie Bewertungen bewältigen kann.
+
+* Sicherheit: Datenschutz ist essenziell, insbesondere da persönliche Bewertungen gespeichert werden. _**(Wie wollen/können wir dies sicherstellen? Falls nicht, nehme ich es raus)**_
+
+* Datenintegrität: Bewertungen und Produktinformationen müssen konsistent gespeichert werden. Änderungen an bestehenden Bewertungen dürfen nur durch die jeweiligen Nutzerinnen und Nutzer erfolgen.
+
+* Zuverlässigkeit: Die Plattform soll eine Verfügbarkeit von mindestens 99 % gewährleisten, sodass alle jederzeit auf ihre Bewertungen zugreifen können.
+
+* Erweiterbarkeit: Die Architektur muss so flexibel gestaltet sein, dass in Zukunft neue Funktionen, wie z. B. das Teilen von Bewertungen oder zusätzliche Filteroptionen, einfach integriert werden können.
+
+* Geräteübergreifende Nutzung: Die Anwendung soll auf verschiedenen Endgeräten (Desktop, Tablet, Smartphone) optimal nutzbar sein.
+
+Diese Qualitätsattribute stellen sicher, dass die Plattform auch über den Rahmen des Schulprojekts hinaus eine solide und nachhaltige Lösung bietet.
 
 ___## 4. Bekannte Beschränkungen___
 
