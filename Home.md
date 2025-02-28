@@ -3,67 +3,116 @@
 # Software Guidebook
 
 ## 1. Kontext
+### Um was geht es bei der Software, dem Produkt, dem System?
+Unsere Webapplikation ist eine universelle Bewertungsplattform, die es Nutzer*innen ermöglicht, Produkte für den eigenen Gebrauch systematisch zu bewerten. Die Hauptidee ist es, eine persönliche Bewertungsdatenbank zu schaffen, mit der Anwender*innen ihre Erfahrungen mit Produkten nachvollziehen können.
 
-## 2. Ziele und Hauptfunktonen
+Ein klassisches Beispiel ist das Bewerten verschiedener Milchsorten: Eine Person probiert verschiedene Marken aus, bewertet jede nach Geschmack, Verträglichkeit und Preis und kann später einfach nachvollziehen, welche am besten abgeschnitten hat. Diese Idee lässt sich auf zahlreiche Produktkategorien erweitern – von Lebensmitteln über technische Geräte bis hin zu anderen Konsumgütern.
 
-## 3. Qualitätsattribute
+Die Plattform hilft Nutzer*innen also, ihre persönlichen Vorlieben zu organisieren und fundierte Entscheidungen basierend auf ihren eigenen Bewertungen zu treffen. Im Gegensatz zu klassischen Bewertungsportalen wie Amazon oder Yelp, die sich auf öffentliche Reviews fokussieren, ist unsere Plattform primär für den privaten Gebrauch gedacht. Optional können Nutzer*innen ihre Bewertungen auch mit anderen via Freundschaftsanfrage (analog bspw. Garmin Connect) teilen, wenn sie dies wünschen.
 
-## 4. Bekannte Beschränkungen
+Ein wichtiger Aspekt unserer Plattform ist, dass nur Produkte bewertet werden können, die über einen scannbaren Code (z.B. Barcode oder QR-Code) verfügen. Dadurch wird sichergestellt, dass alle Bewertungen klar einem bestimmten Produkt zugeordnet sind und Anwender*innen leicht Produkte erneut finden können.
 
-## 5. Verwendete Prinzipien
+### Was wird produziert?
+Unsere Hauptprodukte sind:
 
-## 6. Architektur
+* Eine intuitive Webapplikation, die eine einfache und effiziente Möglichkeit bietet, persönliche Produktbewertungen zu erstellen und zu verwalten.
 
-## 7. Externe Schnittstellen
+* Eine leistungsstarke Filter- und Suchfunktion, die es ermöglicht, vergangene Bewertungen nach bestimmten Kriterien zu durchsuchen (z. B. „Welche Milch fand ich letztes Jahr am besten?“).
 
-## 8. Code
+* Ein flexibles Bewertungssystem, das sowohl numerische Werte (Sternebewertung) als auch detaillierte Kommentare und persönliche Notizen zulässt.
 
-## 9. Data
+* Eine persönliche Datenbank, die die individuellen Präferenzen speichert und den Anwender*innen hilft, fundierte Wiederholungskäufe zu tätigen.
 
-## 10. Infrastructure Architecture
+* Optionale öffentliche Bewertungen, bei denen Nutzer*innen ihre Einschätzungen mit Freund*innen oder der Community teilen können.___
 
-## 11. Installation
+* Eine Scan-Funktion, die es ermöglicht, Produkte über Barcodes oder QR-Codes automatisch zu erfassen und relevante Produktinformationen wie Titel, Beschreibung und Bilder direkt zu importieren.
 
-## 12. Operation und Support
+### Wie passt es ins bestehende Umfeld?
+Während bestehende Plattformen wie Amazon, Yelp oder Trustpilot auf öffentliche Bewertungen setzen, unterscheidet sich unsere Anwendung, indem sie den Fokus auf persönliche Bewertungen und Erinnerungen legt. Dies bedeutet:
 
-## 13. Entscheidungs-Logbuch
+* Privatanwender*innen haben eine verlässliche Quelle für eigene Kaufentscheidungen.
+
+* Kein Einfluss durch Fake-Bewertungen oder Werbung, da die Plattform in erster Linie für den Eigengebrauch entwickelt wird.
+
+* Kein Bewertungszwang für andere, da es den Nutzer*innen freisteht, ob sie ihre Bewertungen öffentlich machen oder privat halten.
+
+* Integration mit externen Systemen möglich, um öffentliche Produktinformationen (z. B. Preise, Herstellerangaben) automatisch zu ergänzen.
+
+* Zusätzliche Features wie das Einsehen von Bewertungen anderer Plattformen und die Bewertungen von Freund*innen ermöglichen eine noch fundiertere Entscheidungsfindung.
+
+### Wer verwendet die Software?
+
+* Konsument*innen: um ihre eigenen Erfahrungen mit Produkten zu speichern und basierend auf vergangenen Bewertungen bessere Kaufentscheidungen zu treffen.
+
+* Foodies und Hobby-Köch*innen: um Lebensmittel zu bewerten und festzuhalten, welche Zutaten oder Marken am besten geschmeckt haben.
+
+* Technikbegeisterte Personen: um Geräte und Gadgets zu vergleichen und basierend auf persönlichen Bewertungen die beste Kaufentscheidung zu treffen.
+
+* Menschen mit Allergien oder Unverträglichkeiten: um Produkte zu markieren, die gut verträglich waren, und solche, die vermieden werden sollten.
 
 
-# Basic requirements 
+Diese Plattform ermöglicht es allen Anwender*innen, ihre persönlichen Präferenzen langfristig zu dokumentieren und sich wiederholende Kaufentscheidungen zu optimieren.
 
-## Home View
+___## 2. Ziele und Hauptfunktonen___
 
-### View
+___## 3. Qualitätsattribute___
 
-- Folder/Category/Group
-- List of all Rits
-- Search
-- Filter
+___## 4. Bekannte Beschränkungen___
 
-### Actions
+___## 5. Verwendete Prinzipien___
 
-- Add Button
-- Option to open Rit
+___## 6. Architektur___
 
-## Rit View
+___## 7. Externe Schnittstellen___
 
-### View
+___## 8. Code___
 
-- Image(s)
-- Title
-- Description/Details
-- Overall Rating
+___## 9. Data___
 
-### Actions
+___## 10. Infrastructure Architecture___
 
-- Edit Rit
-- Delete
-- Open Rating details
-- Overal Rating
-- Rating details (expandable)
+___## 11. Installation___
 
-# Additional Features
+___## 12. Operation und Support___
 
-- Scan Products (coop, etc..) -> automatically create title, description, images etc.?
-- See rating of other sources (Rotten tomatoes..)
-- See ratings of friends on our platform
+___## 13. Entscheidungs-Logbuch___
+
+
+___# Basic requirements ___
+
+___## Home View___
+
+___### View___
+
+___- Folder/Category/Group___
+___- List of all Rits___
+___- Search___
+___- Filter___
+
+___### Actions___
+
+___- Add Button___
+___- Option to open Rit___
+
+___## Rit View___
+
+___### View___
+
+___- Image(s)___
+___- Title___
+___- Description/Details___
+___- Overall Rating___
+
+___### Actions___
+
+___- Edit Rit___
+___- Delete___
+___- Open Rating details___
+___- Overal Rating___
+___- Rating details (expandable)___
+
+___# Additional Features___
+
+___- Scan Products (coop, etc..) -> automatically create title, description, images etc.?___
+___- See rating of other sources (Rotten tomatoes..)___
+___- See ratings of friends on our platform___
