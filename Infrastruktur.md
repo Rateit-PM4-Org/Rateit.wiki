@@ -14,13 +14,13 @@
 - IDE
 
 ## Setup
-**Git-Repo vollständig clonen.**
+_Git-Repo vollständig clonen_
 ### Docker-Setup: Externe Komponenten
-**In infrastructure/docker das docker-compose-dev.yaml ausführen mit Docker.**  
+_In infrastructure/docker das docker-compose-dev.yaml ausführen mit Docker._  
 Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten ein:
 - MongoDB: verfügbar unter localhost:27017, Zugangsdaten root/test
 - MongoExpress (Webclient für MongoDB): verfügbar unter localhost:8081
 ### API einrichten
-Den api-Ordner mit einer IDE öffnen (Empfehlung: IntelliJ).
-Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: bootRunDev
+_Den api-Ordner mit einer IDE öffnen (Empfehlung: IntelliJ)_  
+Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: bootRunDev.
 Die API ist anschliessend unter localhost:8000 verfügbar.
