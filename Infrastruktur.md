@@ -8,8 +8,8 @@
 - api: Backend-API Spring-Boot.
 
 # Github-Workflows
-- docker-image-build-push: Builds a Docker image and pushes it to the ghcr.io-Repository. Is reusable in other workflows.
-- api-CI: Triggers all CI-Workflows including: Docker Image Build/Push
+- docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository. Ist wiederverwendbar in anderen Workflows.
+- api-CI: Triggert alle CI-Workflows für die API. Aktuell: docker-image build/push
 
 # Lokale Entwicklungsumgebung aufbauen
 
