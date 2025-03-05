@@ -37,5 +37,5 @@ Die API ist anschliessend unter localhost:8000 verfügbar.
 - Überprüfen der Installation mit Command: ng version
 ### Frontend einrichten
 _Den frontend-Ordner mit einer IDE öffnen (Empfehlung: WebStorm)_
-Das Frontend lässt sich mit folgendem Command starten: ng serve
+Das Frontend lässt sich mit folgendem Command starten: ng serve.
 Das Frontend ist anschliessend unter localhost:4200 verfügbar.
