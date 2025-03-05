@@ -7,6 +7,10 @@
 - infrastructure: Beinhaltet alle Infrastruktur/CI/CD relevanten files.
 - api: Backend-API Spring-Boot.
 
+# Github-Workflows
+- docker-image-build-push: Builds a Docker image and pushes it to the ghcr.io-Repository. Is reusable in other workflows.
+- api-CI: Triggers all CI-Workflows including: Docker Image Build/Push
+
 # Lokale Entwicklungsumgebung aufbauen
 
 ## Voraussetzungen
