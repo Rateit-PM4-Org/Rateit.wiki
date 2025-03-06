@@ -12,6 +12,8 @@ Teilnehmer*innen:
 
 Abwesend:
 
+## Agenda
+
 ## Notizen
 
 ## Fragerunde
@@ -65,3 +67,32 @@ Input Pascal:
 ## Todos bis 13.03.2025
 - Samuel: User Stories ableiten (in Form von Issues)
 - Pascal: Projektskizze erstellen und abgeben
+- Fabio: User Stories ableiten (in Form von Issues)
+- Micha: User Stories ableiten (in Form von Issues)
+- Michèle: User Stories ableiten (in Form von Issues)
+- Achille & Nicolas: Weiter an den Infrastruktur
+
+# Template Sitzungsprotokoll - 
+Datum:
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+- Projektskizze Stand + Abgabe
+- Infrastruktur Stand
+## Notizen
+
+## Fragerunde
+
+## Ziele
+
+---
