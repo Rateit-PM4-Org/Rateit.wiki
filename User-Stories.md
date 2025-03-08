@@ -1,9 +1,10 @@
 ## Issue 1: Erfassen eines Produkts
 
-### As a user, I want to create (capture) a new product so that I can keep track of it in my product list.
+### As a user, I want to create a new product so that I can keep track of it in my product list.
 
 **What should the user be able to do?**
 
+- Scan a QR/Barcode
 - Enter the product’s basic details (e.g., name, description, etc.).
 - Save it to the system as a personal item.
 
@@ -28,7 +29,7 @@
 
 **What should the user be able to do?**
 
-- Toggle or mark an existing product as “published” (visible to others).
+- Mark an existing product as “published” (visible to others).
 - Possibly add or edit details required for public viewing (e.g., images, categories).
 
 **What is the goal of the user?**
@@ -64,11 +65,13 @@
 
 - The duplicated product should not override or affect the original.
 - It should appear as a distinct product with a new reference.
+- This is useful if a user wants to edit an already existing Product created by someone else.
 
 **When is this user story done?**
 
 - A duplicated product is created and displayed in the user’s list.
 - The user can modify it independently of the original.
+- Can be executed on private and public Products.
 
 ---
 
