@@ -106,17 +106,16 @@
 
 **What should the user be able to do?**
 
-- Provide a rating (e.g., stars, numeric score, or text review).
+- Provide a rating (e.g., stars, or text review with Pro/Con lists).
 - Submit that rating to be stored with the product’s information.
 
 **What is the goal of the user?**
 
-- The user wants to share or record feedback about the product’s quality or characteristics.
+- The user wants to record feedback about the product’s quality or characteristics.
 
 **Is there additional information/context available?**
 
-- Ratings might be visible to other users, depending on privacy settings.
-- There might be constraints on how many times a user can rate the same product.
+- Ratings might be visible to other users, depending on privacy settings. (social features will follow)
 
 **When is this user story done?**
 
@@ -136,7 +135,7 @@
 
 **What is the goal of the user?**
 
-- The user wants to keep track of products they intend to rate, without forgetting.
+- The user wants to keep track of products they intend to rate.
 
 **Is there additional information/context available?**
 
@@ -165,7 +164,6 @@
 
 **Is there additional information/context available?**
 
-- This could include the user’s own edits to a rating or community-driven updates.
 - Detailed timestamps or version logs might be useful.
 
 **When is this user story done?**
@@ -191,7 +189,6 @@
 **Is there additional information/context available?**
 
 - Filters might later refine the search further by rating level or category.
-- Some products might be private or not visible to all users.
 
 **When is this user story done?**
 
@@ -202,7 +199,7 @@
 
 ## Issue 9: Bearbeiten einer Bewertung eines Produkts
 
-### As a user, I want to edit my existing rating of a product so that I can update my feedback if my opinion changes.
+### As a user, I want to edit my existing rating of a product so that I can update my feedback.
 
 **What should the user be able to do?**
 
@@ -231,7 +228,7 @@
 
 **What should the user be able to do?**
 
-- Provide a name (and possibly a description) for the new category.
+- Provide a name (and possibly an icon) for the new category.
 - Save the category so it appears in their category list.
 
 **What is the goal of the user?**
@@ -241,7 +238,7 @@
 **Is there additional information/context available?**
 
 - Categories might later be shared publicly, or they might be private.
-- Some users may create multiple categories or subcategories for better organization.
+- Users may create multiple categories or subcategories for better organization.
 
 **When is this user story done?**
 
@@ -265,7 +262,7 @@
 
 **Is there additional information/context available?**
 
-- Products can possibly belong to multiple categories if the system supports it.
+- Products can belong to multiple categories.
 - The user should see confirmation or immediate reflection of category changes.
 
 **When is this user story done?**
@@ -392,12 +389,11 @@
 **Is there additional information/context available?**
 
 - Personalization might not affect what other users see, if categories are user-specific.
-- Some categories could be locked if they are system-defined or global.
 
 **When is this user story done?**
 
 - The user can reorder, rename, or hide categories.
-- The updated arrangement is saved and shown whenever the user views their categories.
+- The updated arrangement is saved and shown whenever the user views their categories on the Home-Screen.
 
 ---
 
@@ -417,10 +413,39 @@
 
 **Is there additional information/context available?**
 
-- If the system supports social logins or 2FA, those might be managed here as well.
+- If the system supports social logins, those might be managed here as well.
 - The user may want immediate feedback when changes are saved.
 
 **When is this user story done?**
 
 - Profile updates are reflected immediately and consistently across the system.
 - Notification/visibility settings work as specified by the user’s choices.
+
+## Issue 18: Profil erstellen und anmelden
+
+### As a user, I want to log into my account so that I can access my personal ratings, preferences, and history.
+
+**What should the user be able to do?**
+
+- Enter their email/username and password to log in.
+- Use alternative login methods (e.g., Google, Apple, or Facebook login, if supported).
+- See an error message if login credentials are incorrect.
+- Reset their password if they forget it.
+
+**What is the goal of the user?**
+
+- The user wants secure and quick access to their account without unnecessary steps.
+
+**Is there additional information/context available?**
+
+- Login sessions should be persistent until the user logs out or a session expires.
+- Multi-factor authentication (MFA) might be required for added security.
+- The system should prevent brute-force attacks with a rate limit on failed login attempts.
+
+**When is this user story done?**
+
+- The user can successfully log in and access their account.
+- Error handling and messages guide the user in case of incorrect credentials.
+- The "Forgot Password" functionality is available and working.
+- Login sessions persist as expected.
+
