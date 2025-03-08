@@ -9,8 +9,17 @@
 - frontend: Angular project to show api calls
 
 # Github-Workflows
-- docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository. Ist wiederverwendbar in anderen Workflows.
-- api-CI: Triggert alle CI-Workflows für die API. Aktuell: docker-image build/push
+- module-docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository. Ist wiederverwendbar in anderen Workflows.
+- module-angular-test: Testet eine Angular Applikation. Aktuell Jasmin + SonarScanner (mit Report am Schluss).
+- module-java-test: Testet eine Gradle-Applikation: mit SonarCloud + JaCoCo Coverage + Testresultate am Schluss.
+
+Alle folgenden Jobs werden nur bei Änderungen in den entsprechenden Folders ausgeführt (ansonsten wird auf die vorherige Ausführung verwiesen).
+- api-CD: Triggert alle CD-Workflows für die API. Aktuell: docker-image build/push (einmal für push stage/main).
+- frontend-CD: Triggert alle CD-Workflows für die API. Aktuell: docker-image build/push (einmal für push stage/main).
+- api-CI: Triggert CI-Workflows für API. Aktuell java-test auf api-Folder.
+- frontend-CI: Triggert CI-Workflows fürs Frontend. Aktuell java-test auf api-Folder.
+
+Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen laufen). Beim Merge werden dann die neuen Docker-Images erstellt.
 
 # Lokale Entwicklungsumgebung aufbauen
 
