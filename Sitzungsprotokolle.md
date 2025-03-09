@@ -88,6 +88,7 @@ Abwesend:
 
 ## Agenda
 - Projektskizze Stand + Abgabe
+- User Stories Stand + Besprechungen
 - Infrastruktur Stand
 ## Notizen
 
