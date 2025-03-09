@@ -55,7 +55,7 @@
 **What should the user be able to do?**
 
 - Select an existing product and clone all or most of its details.
-- Edit the duplicate to individualize it (e.g., change name, features).
+- Edit the duplicate to individualize its details.
 
 **What is the goal of the user?**
 
@@ -64,8 +64,7 @@
 **Is there additional information/context available?**
 
 - The duplicated product should not override or affect the original.
-- It should appear as a distinct product with a new reference.
-- This is useful if a user wants to edit an already existing Product created by someone else.
+- It should appear as a distinct product in the user’s list of products.
 
 **When is this user story done?**
 
@@ -91,7 +90,7 @@
 **Is there additional information/context available?**
 
 - Previously published products may need re-approval or notification to viewers if changed.
-- Editing should not affect other users’ private copies (if duplication exists).
+- Editing should not affect other users’ private copies.
 
 **When is this user story done?**
 
@@ -106,7 +105,7 @@
 
 **What should the user be able to do?**
 
-- Provide a rating (e.g., stars, or text review with Pro/Con lists).
+- Provide a rating (stars with additional text (optional)).
 - Submit that rating to be stored with the product’s information.
 
 **What is the goal of the user?**
@@ -120,7 +119,7 @@
 **When is this user story done?**
 
 - The product shows a new rating from the user.
-- The rating is stored and can be retrieved as part of the product’s overall feedback.
+- The rating is stored and can be retrieved.
 
 ---
 
@@ -140,7 +139,7 @@
 **Is there additional information/context available?**
 
 - “To Rate” might appear in the user’s personal lists or reminders.
-- Once rated, the product might automatically lose this status (or require manual removal).
+- Once rated, the product might automatically lose this status.
 
 **When is this user story done?**
 
@@ -160,7 +159,7 @@
 
 **What is the goal of the user?**
 
-- The user wants transparency on how a product’s rating evolved (their own or overall if available).
+- The user wants transparency on how a product’s rating evolved (their own past ratings).
 
 **Is there additional information/context available?**
 
@@ -179,16 +178,16 @@
 
 **What should the user be able to do?**
 
-- Enter keywords or criteria (e.g., product name, rating score) to find a product.
+- Enter product name to find a product.
 - See matching products in the search results.
 
 **What is the goal of the user?**
 
-- The user wants easy access to items they or others have evaluated, avoiding manual browsing.
+- The user wants easy access to items they have evaluated.
 
 **Is there additional information/context available?**
 
-- Filters might later refine the search further by rating level or category.
+- Filters can further refine the search by rating level or category.
 
 **When is this user story done?**
 
@@ -208,7 +207,7 @@
 
 **What is the goal of the user?**
 
-- The user wants the freedom to refine or correct their initial feedback.
+- The user wants the freedom to refine or correct their initial rating.
 
 **Is there additional information/context available?**
 
@@ -237,7 +236,6 @@
 
 **Is there additional information/context available?**
 
-- Categories might later be shared publicly, or they might be private.
 - Users may create multiple categories or subcategories for better organization.
 
 **When is this user story done?**
@@ -278,7 +276,7 @@
 
 **What should the user be able to do?**
 
-- View a categorized list of their own products: those already rated, marked “To Rate,” or personally created.
+- View a categorized list of their own products: product type, those already rated, marked “To Rate,” or personally created.
 - Switch between these views easily.
 
 **What is the goal of the user?**
@@ -303,7 +301,7 @@
 
 **What should the user be able to do?**
 
-- Open a view that displays every category (either user’s own or general/public).
+- Open a view that displays every category (predefined and user created).
 - Click or select a category to see its contained products.
 
 **What is the goal of the user?**
@@ -313,7 +311,7 @@
 **Is there additional information/context available?**
 
 - Categories might be displayed with icons, descriptions, or product counts.
-- Private categories should only be visible to the owner if privacy settings apply.
+- User created categories are private and only be visible to the user.
 
 **When is this user story done?**
 
@@ -337,8 +335,8 @@
 
 **Is there additional information/context available?**
 
-- Filters might include both global attributes (e.g., rating) and user-specific attributes (e.g., “To Rate”).
-- The system should allow multiple filters at once if possible.
+- Filters might include both global attributes (e.g., category) and user-specific attributes (e.g., rating).
+- The system should allow multiple filters at once.
 
 **When is this user story done?**
 
@@ -380,7 +378,6 @@
 
 - Rearrange categories in a preferred order.
 - Hide or rename categories to better reflect personal organization.
-- Possibly group or nest categories if supported by the system.
 
 **What is the goal of the user?**
 
@@ -388,7 +385,7 @@
 
 **Is there additional information/context available?**
 
-- Personalization might not affect what other users see, if categories are user-specific.
+- Personalization might not affect what other users see, categories are user-specific.
 
 **When is this user story done?**
 
@@ -403,17 +400,16 @@
 
 **What should the user be able to do?**
 
-- Change username, profile picture, bio, or other personal information.
+- Change credentials (username, e-mail address, password), profile picture.
 - Adjust notification preferences for product updates, ratings, etc.
 - Set privacy options (e.g., whether their ratings or products are publicly visible).
 
 **What is the goal of the user?**
 
-- The user wants a personalized experience and control over their profile’s appearance and privacy.
+- The user wants to control their account settings and appearance (when social features are available).
 
 **Is there additional information/context available?**
 
-- If the system supports social logins, those might be managed here as well.
 - The user may want immediate feedback when changes are saved.
 
 **When is this user story done?**
@@ -427,25 +423,24 @@
 
 **What should the user be able to do?**
 
-- Enter their email/username and password to log in.
-- Use alternative login methods (e.g., Google, Apple, or Facebook login, if supported).
-- See an error message if login credentials are incorrect.
-- Reset their password if they forget it.
+- Create a new profile by providing essential details (e.g., email, password, username).
+- Log in using these credentials (email/username and password).
+- Use alternative login methods (Google, Apple, or Facebook), if supported.
+- See an error message when login credentials are incorrect.
+- Reset the password if they forget it.
 
 **What is the goal of the user?**
 
-- The user wants secure and quick access to their account without unnecessary steps.
+- The user wants an easy way to set up their account and to access the application.
 
 **Is there additional information/context available?**
 
-- Login sessions should be persistent until the user logs out or a session expires.
+- Login sessions should persist until the user logs out or the session expires.
 - Multi-factor authentication (MFA) might be required for added security.
 - The system should prevent brute-force attacks with a rate limit on failed login attempts.
 
 **When is this user story done?**
 
-- The user can successfully log in and access their account.
-- Error handling and messages guide the user in case of incorrect credentials.
-- The "Forgot Password" functionality is available and working.
-- Login sessions persist as expected.
-
+- The user can successfully create a new account and then log in to access their account.
+- The system displays clear error messages for incorrect credentials and allows password resets.
+- User sessions remain active as intended until logout or session timeout.
