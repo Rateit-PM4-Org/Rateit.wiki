@@ -1,5 +1,3 @@
-# Software Guidebook
-
 ## 1. Kontext
 
 ### Um was geht es bei der Software, dem Produkt, dem System?
