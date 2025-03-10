@@ -1,4 +1,18 @@
-## Issue 1: Erfassen eines Produkts
+# Definitions
+
+**Rit:**
+A Rit is a product that can belong to categories and can be rated. It is possible to have duplicate Rits.
+
+**Rating:**
+A rating always belongs to one Rit. A Rit can have multiple ratings and therefore create a rating history. A rating has a unique timestamp.
+
+**Category:**
+A category is a Tag that can be assigned to a Rit. A Rit can be assigned to multiple categories. Categories can also have sub-categories. Categories cannot be duplicate.
+
+
+# Issues
+
+## Issue 1: Erfassen eines Rit
 
 ### As a user, I want to create a new product so that I can keep track of it in my product list.
 
@@ -6,6 +20,8 @@
 
 - Scan a QR/Barcode
 - Enter the product’s basic details (e.g., name, description, etc.).
+- Set the visibility (Public/Private) of the Product.
+- Assign it to a category
 - Save it to the system as a personal item.
 
 **What is the goal of the user?**
@@ -23,7 +39,7 @@
 
 ---
 
-## Issue 2: Veröffentlichen eines erfassten Produkts
+## Issue 2: Veröffentlichen eines erfassten Rit
 
 ### As a user, I want to publish a product I have already created so that others can see and potentially interact with it.
 
@@ -48,7 +64,7 @@
 
 ---
 
-## Issue 3: Duplizieren eines bereits erfassten Produkts
+## Issue 3: Duplizieren eines bereits erfassten Rit
 
 ### As a user, I want to duplicate an existing product so that I can quickly create a similar item with some differences.
 
@@ -74,7 +90,7 @@
 
 ---
 
-## Issue 4: Bearbeiten der Details eines selbst erfassten Produkts
+## Issue 4: Bearbeiten der Details eines selbst erfassten Rit
 
 ### As a user, I want to edit the details of my own product so that I can keep its information accurate and up to date.
 
@@ -99,7 +115,7 @@
 
 ---
 
-## Issue 5: Bewerten eines Produkts
+## Issue 5: Bewerten eines Rit
 
 ### As a user, I want to rate a product so that I can express my opinion and track my evaluation.
 
@@ -123,7 +139,7 @@
 
 ---
 
-## Issue 6: Setzen eines Produkts auf “To Rate”
+## Issue 6: Setzen eines Rit auf “To Rate”
 
 ### As a user, I want to mark a product as “To Rate” so that I can remember to evaluate it later.
 
@@ -148,7 +164,7 @@
 
 ---
 
-## Issue 7: Einsehen des Bewertungsverlaufs zu einem Produkt
+## Issue 7: Einsehen des Bewertungsverlaufs zu einem Rit
 
 ### As a user, I want to see the rating history of a product so that I can understand how its evaluations have changed over time.
 
@@ -172,7 +188,7 @@
 
 ---
 
-## Issue 8: Suchen eines bereits bewerteten Produkts
+## Issue 8: Suchen eines bereits bewerteten Rits
 
 ### As a user, I want to search for a product that has already been rated so that I can quickly locate and review it.
 
@@ -196,7 +212,7 @@
 
 ---
 
-## Issue 9: Bearbeiten einer Bewertung eines Produkts
+## Issue 9: Bearbeiten einer Bewertung eines Rit
 
 ### As a user, I want to edit my existing rating of a product so that I can update my feedback.
 
@@ -211,7 +227,6 @@
 
 **Is there additional information/context available?**
 
-- The system may track rating history or show that a rating was edited.
 - Other users might see the updated review if it’s public.
 
 **When is this user story done?**
@@ -221,7 +236,7 @@
 
 ---
 
-## Issue 10: Erstellen einer neuen Kategorie von Produkten
+## Issue 10: Erstellen einer neuen Kategorie von Rits
 
 ### As a user, I want to create a new product category so that I can better organize my products.
 
@@ -245,7 +260,7 @@
 
 ---
 
-## Issue 11: Hinzufügen von Produkten zu einer Kategorie
+## Issue 11: Hinzufügen von Rits zu einer Kategorie
 
 ### As a user, I want to add products to a specific category so that I can keep them organized under a relevant label.
 
@@ -270,14 +285,13 @@
 
 ---
 
-## Issue 12: Auflisten eigener Produkte (Bewertete / To Rate / Selbst erstellt)
+## Issue 12: Auflisten der Rits
 
-### As a user, I want to list my products by status so that I can quickly see which items I have rated, which need rating, or which I created.
+### As a user, I want to list my Rits so that I can quickly see which items I have rated, which need rating, or which I created.
 
 **What should the user be able to do?**
 
 - View a categorized list of their own products: product type, those already rated, marked “To Rate,” or personally created.
-- Switch between these views easily.
 
 **What is the goal of the user?**
 
@@ -290,7 +304,7 @@
 
 **When is this user story done?**
 
-- The user can open a page/section to see products grouped by each status.
+- The user can open a page/section to see products and optionally grouped by each status.
 - The lists are accurate and up to date with any changes (e.g., new ratings, new products).
 
 ---
@@ -320,13 +334,13 @@
 
 ---
 
-## Issue 14: Anwenden von Suchfiltern auf alle Produkte
+## Issue 14: Anwenden von Suchfiltern auf alle Rits
 
 ### As a user, I want to apply search filters to all products so that I can narrow down the items that match my criteria.
 
 **What should the user be able to do?**
 
-- Choose from various filters (e.g., category, rating range, date added).
+- Choose from various filters (e.g., Rated, To Rate, Created by me, category, rating range, date added).
 - Combine filters to refine the search results.
 
 **What is the goal of the user?**
@@ -335,7 +349,7 @@
 
 **Is there additional information/context available?**
 
-- Filters might include both global attributes (e.g., category) and user-specific attributes (e.g., rating).
+- Separate overview screens might be helpful (e.g. My Products, To Rate, etc.)
 - The system should allow multiple filters at once.
 
 **When is this user story done?**
