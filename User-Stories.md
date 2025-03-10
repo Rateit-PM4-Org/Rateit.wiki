@@ -14,7 +14,7 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 ## Issue 1: Erfassen eines Rit
 
-### As a user, I want to create a new product so that I can keep track of it in my product list.
+### As a user, I want to create a new Rit so that I can keep track of it in my product list.
 
 **What should the user be able to do?**
 
@@ -30,22 +30,22 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **Is there additional information/context available?**
 
-- Products might later be published, rated, or categorized, but at this stage, the primary need is just to capture the product data.
+- Rits might later be published, rated, or categorized, but at this stage, the primary need is just to capture the product data.
 
 **When is this user story done?**
 
-- A new product can be created and appears in the user’s list of products.
+- A new Rit can be created and appears in the user’s list of Rits.
 - All entered details are stored and can be retrieved.
 
 ---
 
 ## Issue 2: Veröffentlichen eines erfassten Rit
 
-### As a user, I want to publish a product I have already created so that others can see and potentially interact with it.
+### As a user, I want to publish a Rit I have already created so that others can see and potentially interact with it.
 
 **What should the user be able to do?**
 
-- Mark an existing product as “published” (visible to others).
+- Mark an existing Rit as “published” (visible to others).
 - Possibly add or edit details required for public viewing (e.g., images, categories).
 
 **What is the goal of the user?**
@@ -59,40 +59,40 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **When is this user story done?**
 
-- The product’s status is changed to “published.”
+- The Rit’s status is changed to “published.”
 - Other users can see or discover the product, depending on the system’s permissions/visibility rules.
 
 ---
 
 ## Issue 3: Duplizieren eines bereits erfassten Rit
 
-### As a user, I want to duplicate an existing product so that I can quickly create a similar item with some differences.
+### As a user, I want to duplicate an existing Rit so that I can quickly create a similar item with some differences.
 
 **What should the user be able to do?**
 
-- Select an existing product and clone all or most of its details.
+- Select an existing Rit and clone all or most of its details.
 - Edit the duplicate to individualize its details.
 
 **What is the goal of the user?**
 
-- The user wants to avoid re-entering the same information for products that are very similar.
+- The user wants to avoid re-entering the same information for Rits that are very similar.
 
 **Is there additional information/context available?**
 
-- The duplicated product should not override or affect the original.
-- It should appear as a distinct product in the user’s list of products.
+- The duplicated Rit should not override or affect the original.
+- It should appear as a distinct Rit in the user’s list of Rits.
 
 **When is this user story done?**
 
-- A duplicated product is created and displayed in the user’s list.
+- A duplicated Rit is created and displayed in the user’s list.
 - The user can modify it independently of the original.
-- Can be executed on private and public Products.
+- Can be executed on private and public Rits.
 
 ---
 
 ## Issue 4: Bearbeiten der Details eines selbst erfassten Rit
 
-### As a user, I want to edit the details of my own product so that I can keep its information accurate and up to date.
+### As a user, I want to edit the details of my own Rit so that I can keep its information accurate and up to date.
 
 **What should the user be able to do?**
 
@@ -105,24 +105,24 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **Is there additional information/context available?**
 
-- Previously published products may need re-approval or notification to viewers if changed.
+- Previously published Rits may need re-approval or notification to viewers if changed.
 - Editing should not affect other users’ private copies.
 
 **When is this user story done?**
 
-- The product’s new details are saved and displayed correctly.
-- The system reflects the updated information wherever the product is shown.
+- The Rit’s new details are saved and displayed correctly.
+- The system reflects the updated information wherever the Rit is shown.
 
 ---
 
 ## Issue 5: Bewerten eines Rit
 
-### As a user, I want to rate a product so that I can express my opinion and track my evaluation.
+### As a user, I want to rate a Rit (product) so that I can express my opinion and track my evaluation.
 
 **What should the user be able to do?**
 
 - Provide a rating (stars with additional text (optional)).
-- Submit that rating to be stored with the product’s information.
+- Submit that rating to be stored with the Rit’s information.
 
 **What is the goal of the user?**
 
@@ -134,39 +134,39 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **When is this user story done?**
 
-- The product shows a new rating from the user.
+- The Rit shows a new rating from the user.
 - The rating is stored and can be retrieved.
 
 ---
 
 ## Issue 6: Setzen eines Rit auf “To Rate”
 
-### As a user, I want to mark a product as “To Rate” so that I can remember to evaluate it later.
+### As a user, I want to mark a Rit as “To Rate” so that I can remember to evaluate it later.
 
 **What should the user be able to do?**
 
-- Mark a product with a special status (e.g., “To Rate”).
-- Easily find products flagged this way.
+- Mark a Rit with a special status (e.g., “To Rate”).
+- Easily find Rits flagged this way.
 
 **What is the goal of the user?**
 
-- The user wants to keep track of products they intend to rate.
+- The user wants to keep track of Rits they intend to rate.
 
 **Is there additional information/context available?**
 
 - “To Rate” might appear in the user’s personal lists or reminders.
-- Once rated, the product might automatically lose this status.
+- Once rated, the Rit might automatically lose this status.
 
 **When is this user story done?**
 
-- The product is visibly marked as “To Rate” in the user’s product list.
+- The Rit is visibly marked as “To Rate” in the user’s product list.
 - The user can later locate and rate it when ready.
 
 ---
 
 ## Issue 7: Einsehen des Bewertungsverlaufs zu einem Rit
 
-### As a user, I want to see the rating history of a product so that I can understand how its evaluations have changed over time.
+### As a user, I want to see the rating history of a Rit so that I can understand how its evaluations have changed over time.
 
 **What should the user be able to do?**
 
@@ -175,7 +175,7 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **What is the goal of the user?**
 
-- The user wants transparency on how a product’s rating evolved (their own past ratings).
+- The user wants transparency on how a Rit’s rating evolved (their own past ratings).
 
 **Is there additional information/context available?**
 
@@ -190,12 +190,12 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 ## Issue 8: Suchen eines bereits bewerteten Rits
 
-### As a user, I want to search for a product that has already been rated so that I can quickly locate and review it.
+### As a user, I want to search for a Rit that has already been rated so that I can quickly locate and review it.
 
 **What should the user be able to do?**
 
 - Enter product name to find a product.
-- See matching products in the search results.
+- See matching Rits in the search results.
 
 **What is the goal of the user?**
 
@@ -207,19 +207,19 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **When is this user story done?**
 
-- The user can enter a query and retrieve products that match the search criteria.
+- The user can enter a query and retrieve Rits that match the search criteria.
 - Rated products appear with sufficient details to confirm the correct match.
 
 ---
 
 ## Issue 9: Bearbeiten einer Bewertung eines Rit
 
-### As a user, I want to edit my existing rating of a product so that I can update my feedback.
+### As a user, I want to edit my existing rating of a Rit so that I can update my feedback.
 
 **What should the user be able to do?**
 
 - Modify the details of the rating (e.g., change the score, adjust the text review).
-- Save these changes and have them reflected in the product’s overall rating.
+- Save these changes and have them reflected in the Rit’s overall rating.
 
 **What is the goal of the user?**
 
@@ -231,14 +231,14 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **When is this user story done?**
 
-- The rating is updated, and the product’s displayed rating accurately reflects the new information.
+- The rating is updated, and the Rit’s displayed rating accurately reflects the new information.
 - The user’s review history shows or notes the edit.
 
 ---
 
 ## Issue 10: Erstellen einer neuen Kategorie von Rits
 
-### As a user, I want to create a new product category so that I can better organize my products.
+### As a user, I want to create a new Rit category so that I can better organize my Rits.
 
 **What should the user be able to do?**
 
@@ -247,7 +247,7 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **What is the goal of the user?**
 
-- The user wants a structured way to group similar products.
+- The user wants a structured way to group similar Rits.
 
 **Is there additional information/context available?**
 
@@ -256,31 +256,31 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 **When is this user story done?**
 
 - The category is created and visible to the user in their category overview.
-- The user can add products to it immediately or later.
+- The user can add Rits to it immediately or later.
 
 ---
 
 ## Issue 11: Hinzufügen von Rits zu einer Kategorie
 
-### As a user, I want to add products to a specific category so that I can keep them organized under a relevant label.
+### As a user, I want to add Rits to a specific category so that I can keep them organized under a relevant label.
 
 **What should the user be able to do?**
 
-- Select one or more products and assign them to a chosen category.
-- Move or remove products from the category if needed.
+- Select one or more Rits and assign them to a chosen category.
+- Move or remove Rits from the category if needed.
 
 **What is the goal of the user?**
 
-- The user wants a quick way to group products for easier browsing or searching.
+- The user wants a quick way to group Rits for easier browsing or searching.
 
 **Is there additional information/context available?**
 
-- Products can belong to multiple categories.
+- Rits can belong to multiple categories.
 - The user should see confirmation or immediate reflection of category changes.
 
 **When is this user story done?**
 
-- Products show up under the selected category in listings or searches.
+- Rits show up under the selected category in listings or searches.
 - The user can verify that the category assignment is correct.
 
 ---
@@ -291,7 +291,7 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **What should the user be able to do?**
 
-- View a categorized list of their own products: product type, those already rated, marked “To Rate,” or personally created.
+- View a categorized list of their own Rits: product type, those already rated, marked “To Rate,” or personally created.
 
 **What is the goal of the user?**
 
@@ -299,13 +299,13 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **Is there additional information/context available?**
 
-- A single product might appear in multiple lists (e.g., created by the user and also rated).
+- A single Rit might appear in multiple lists (e.g., created by the user and also rated).
 - Additional filters or sorting might be applied within each list.
 
 **When is this user story done?**
 
-- The user can open a page/section to see products and optionally grouped by each status.
-- The lists are accurate and up to date with any changes (e.g., new ratings, new products).
+- The user can open a page/section to see Rits and optionally grouped by each status.
+- The lists are accurate and up to date with any changes (e.g., new ratings, new Rits).
 
 ---
 
@@ -316,27 +316,27 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 **What should the user be able to do?**
 
 - Open a view that displays every category (predefined and user created).
-- Click or select a category to see its contained products.
+- Click or select a category to see its contained Rits.
 
 **What is the goal of the user?**
 
-- The user wants a quick overview of how products are organized.
+- The user wants a quick overview of how Rits are organized.
 
 **Is there additional information/context available?**
 
-- Categories might be displayed with icons, descriptions, or product counts.
+- Categories might be displayed with icons, descriptions, or Rit counts.
 - User created categories are private and only be visible to the user.
 
 **When is this user story done?**
 
 - All relevant categories are listed.
-- The user can access or navigate to see products within each category.
+- The user can access or navigate to see Rits within each category.
 
 ---
 
 ## Issue 14: Anwenden von Suchfiltern auf alle Rits
 
-### As a user, I want to apply search filters to all products so that I can narrow down the items that match my criteria.
+### As a user, I want to apply search filters to all Rits so that I can narrow down the items that match my criteria.
 
 **What should the user be able to do?**
 
@@ -345,32 +345,32 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 **What is the goal of the user?**
 
-- The user wants to find specific products without scrolling through an entire list.
+- The user wants to find specific Rits without scrolling through an entire list.
 
 **Is there additional information/context available?**
 
-- Separate overview screens might be helpful (e.g. My Products, To Rate, etc.)
+- Separate overview screens might be helpful (e.g. My Rits, To Rate, etc.)
 - The system should allow multiple filters at once.
 
 **When is this user story done?**
 
-- The user can select filters and see an updated, narrowed list of products.
+- The user can select filters and see an updated, narrowed list of Rits.
 - The filters can be cleared or changed to broaden/narrow the results further.
 
 ---
 
 ## Issue 15: Sortieren von Suchergebnissen nach Eigenschaften
 
-### As a user, I want to sort search results by different properties so that I can find relevant products in a specific order.
+### As a user, I want to sort search results by different properties so that I can find relevant Rits in a specific order.
 
 **What should the user be able to do?**
 
 - Pick a sorting criterion (e.g., alphabetically, date created, highest rating).
-- Re-sort the list quickly to compare products in different ways.
+- Re-sort the list quickly to compare Rits in different ways.
 
 **What is the goal of the user?**
 
-- The user wants to evaluate products based on different priorities or preferences.
+- The user wants to evaluate Rits based on different priorities or preferences.
 
 **Is there additional information/context available?**
 
@@ -386,7 +386,7 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 
 ## Issue 16: Personalisieren der Kategorien-Übersicht
 
-### As a user, I want to personalize my categories overview so that I can organize my product categories in a way that suits my needs.
+### As a user, I want to personalize my categories overview so that I can organize my Rit categories in a way that suits my needs.
 
 **What should the user be able to do?**
 
@@ -415,8 +415,8 @@ A category is a Tag that can be assigned to a Rit. A Rit can be assigned to mult
 **What should the user be able to do?**
 
 - Change credentials (username, e-mail address, password), profile picture.
-- Adjust notification preferences for product updates, ratings, etc.
-- Set privacy options (e.g., whether their ratings or products are publicly visible).
+- Adjust notification preferences for Rit updates, ratings, etc.
+- Set privacy options (e.g., whether their ratings or Rits are publicly visible).
 
 **What is the goal of the user?**
 
