@@ -9,17 +9,18 @@
 - frontend: Angular project to show api calls
 
 # Github-Workflows
-- module-docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository. Ist wiederverwendbar in anderen Workflows.
+Folgende Workflows können wiederverwendet werden:
+- module-docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository.
 - module-angular-test: Testet eine Angular Applikation. Aktuell Jasmin + SonarScanner (mit Report am Schluss).
 - module-java-test: Testet eine Gradle-Applikation: mit SonarCloud + JaCoCo Coverage + Testresultate am Schluss.
 
-Alle folgenden Jobs werden nur bei Änderungen in den entsprechenden Folders ausgeführt (ansonsten wird auf die vorherige Ausführung verwiesen).
-- api-CD: Triggert alle CD-Workflows für die API. Aktuell: docker-image build/push (einmal für push stage/main).
-- frontend-CD: Triggert alle CD-Workflows für die API. Aktuell: docker-image build/push (einmal für push stage/main).
-- api-CI: Triggert CI-Workflows für API. Aktuell java-test auf api-Folder.
-- frontend-CI: Triggert CI-Workflows fürs Frontend. Aktuell java-test auf api-Folder.
+Die folgenden Jobs sind aktuell aktiv:
+- api-CD: Triggert alle CD-Workflows für die API (auf Push main/stage). Aktuell: docker-image build/push (einmal für push stage/main).
+- frontend-CD: Triggert alle CD-Workflows für die API (auf Push main/stage). Aktuell: docker-image build/push (einmal für push stage/main).
+- api-CI: Triggert CI-Workflows für API (auf Push main/stage + Pull-Requests auf main/stage). Aktuell java-test auf api-Folder.
+- frontend-CI: Triggert CI-Workflows fürs Frontend (auf Push main/stage + Pull-Requests auf main/stage). Aktuell angular-test auf frontend-Folder.
 
-Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen laufen). Beim Merge werden dann die neuen Docker-Images erstellt.
+Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen fehlerfrei laufen müssen). Beim Merge werden dann die neuen Docker-Images erstellt.
 
 # Lokale Entwicklungsumgebung aufbauen
 
