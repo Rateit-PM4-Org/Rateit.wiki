@@ -72,8 +72,8 @@ Input Pascal:
 - Michèle: User Stories ableiten (in Form von Issues)
 - Achille & Nicolas: Weiter an den Infrastruktur
 
-# Template Sitzungsprotokoll - 
-Datum:
+# Template Sitzungsprotokoll - Sprint 1
+Datum: 13.03.2025
 
 Teilnehmer*innen:
 - Achille Hünenberger
@@ -88,13 +88,40 @@ Abwesend:
 
 ## Agenda
 - Projektskizze Stand + Abgabe (hier noch grober Zeitplan besprechen)
-- User Stories Stand + Besprechungen
+- User Stories Stand + Besprechung
 - Infrastruktur Stand
 - Was muss für nächste Woche noch gemacht werden?
+
 ## Notizen
+### Projektskizze Stand + Abgabe (hier noch grober Zeitplan besprechen)
+- Projektskizze ist soweit erledigt. Ressourcen (Skills)**** und Zeitplanung wurden ergänzt.
+
+### User Stories Stand + Besprechung
+- Initiale User Stories wurden erfasst und haben den Tag "MVP", nachträglich hinzugefügte User Stories sind daran erkennbar, dass diese keinen "MVP" Tag haben. Issues können die Prioritäten "prio-high", "prio-medium" oder "prio-low" haben.
+- User Stories im Team besprochen und priorisiert.
+- Neue User Story "Suchen eines Rits mittels Barcode" aus der User Story "Erfassen eines Rits" abgeleitet.
+- Verantwortlichkeit für User Stories eingeteilt
+
+### Infrastruktur
+- Push von Code nur über Pull Requests möglich.
+- Um zu mergen, muss man die aktuellste Version vom Staging haben und es müssen alle Tests erfolgreich durchlaufen.
+
 
 ## Fragerunde
+- Input Michèle: Abwesend in der ersten Woche von Sprint 2 (Datum noch hinzufügen)
+- Input Fabio: Abwesend in der ersten Woche von Sprint 2 (Datum noch hinzufügen)
 
-## Ziele
+
+## Todos bis 20.03.2025
+- Alle Teammitglieder*innen testen die lokale Entwicklungsumgebung. Anleitung: [Lokale Entwicklungsumgebung aufbauen](https://github.com/Rateit-PM4-Org/Rateit/wiki/Infrastruktur#lokale-entwicklungsumgebung-aufbauen).
+
+## Ziele für Sprint 2
+Achille, Nicolas, Fabio: 
+- [Profil erstellen und anmelden #65](https://github.com/Rateit-PM4-Org/Rateit/issues/65)
+
+Micha, Michèle, Pascal, Samuel: 
+- [Erfassen eines Rit #48](https://github.com/Rateit-PM4-Org/Rateit/issues/48)
+- [Bewerten eines Rit #52](https://github.com/Rateit-PM4-Org/Rateit/issues/52)
+
 
 ---
