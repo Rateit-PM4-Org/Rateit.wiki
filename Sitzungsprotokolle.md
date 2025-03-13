@@ -90,6 +90,7 @@ Abwesend:
 - Projektskizze Stand + Abgabe (hier noch grober Zeitplan besprechen)
 - User Stories Stand + Besprechungen
 - Infrastruktur Stand
+- Was muss für nächste Woche noch gemacht werden?
 ## Notizen
 
 ## Fragerunde
