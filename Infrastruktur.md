@@ -27,17 +27,22 @@ Main/Stage sind geschützt und können erst mit einem Pull-Request geändert wer
 ## Voraussetzungen
 - Docker
 - IDE
-- Node.js (Überprüfen der Installation mit Command: node -v)
-- Angular (Überprüfen der Installation mit Command: ng version)
+- Node.js (Überprüfen der Installation mit Command: `node -v`)
+- Angular (Überprüfen der Installation mit Command: `ng version`)
 
 
 ## Setup
+
 _Git-Repo vollständig clonen_
+
 ### Docker-Setup: Externe Komponenten
-_In infrastructure/docker das docker-compose-dev.yaml ausführen mit Docker._  
+
+In infrastructure/docker das docker-compose-dev.yaml ausführen mit Docker (`docker compose -f docker-compose-dev.yaml up`)
+
 Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten ein:
 - MongoDB: verfügbar unter localhost:27017, Zugangsdaten root/test
 - MongoExpress (Webclient für MongoDB): verfügbar unter localhost:8081
+
 ### API einrichten
 _Den api-Ordner mit einer IDE öffnen (Empfehlung: IntelliJ)_  
 Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: bootRunDev.
