@@ -47,10 +47,13 @@ Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten 
 _Den api-Ordner mit einer IDE öffnen (Empfehlung: IntelliJ)_  
 Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: bootRunDev.
 Die API ist anschliessend unter localhost:8000 verfügbar.
+
 ### Angular installieren
-- Folgenden Command ausführen: npm install -g @angular/cli
-- Überprüfen der Installation mit Command: ng version
+- Folgenden Command ausführen: `npm install -g @angular/cli`
+- Überprüfen der Installation mit Command: `ng version`
+
 ### Frontend einrichten
 _Den frontend-Ordner mit einer IDE öffnen (Empfehlung: WebStorm)_
+
 Das Frontend lässt sich mit folgendem Command starten: ng serve.
 Das Frontend ist anschliessend unter localhost:4200 verfügbar.
