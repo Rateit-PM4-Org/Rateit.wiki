@@ -36,16 +36,16 @@ Main/Stage sind geschützt und können erst mit einem Pull-Request geändert wer
 _Git-Repo vollständig clonen_
 
 ### Docker-Setup: Externe Komponenten
-
-In infrastructure/docker das docker-compose-dev.yaml ausführen mit Docker (`docker compose -f docker-compose-dev.yaml up`)
+In **infrastructure/docker** das **docker-compose-dev.yaml** ausführen mit Docker (`docker compose -f docker-compose-dev.yaml up`)
 
 Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten ein:
 - MongoDB: verfügbar unter localhost:27017, Zugangsdaten root/test
 - MongoExpress (Webclient für MongoDB): verfügbar unter localhost:8081
 
 ### API einrichten
-_Den api-Ordner mit einer IDE öffnen (Empfehlung: IntelliJ)_  
-Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: bootRunDev.
+_Den **api-Ordner** mit einer IDE öffnen (Empfehlung: IntelliJ)_  
+
+Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: `bootRunDev`.
 Die API ist anschliessend unter localhost:8000 verfügbar.
 
 ### Angular installieren
@@ -53,7 +53,7 @@ Die API ist anschliessend unter localhost:8000 verfügbar.
 - Überprüfen der Installation mit Command: `ng version`
 
 ### Frontend einrichten
-_Den frontend-Ordner mit einer IDE öffnen (Empfehlung: WebStorm)_
+_Den **frontend-Ordner** mit einer IDE öffnen (Empfehlung: WebStorm)_
 
-Das Frontend lässt sich mit folgendem Command starten: ng serve.
+Das Frontend lässt sich mit folgendem Command starten: `ng serve`.
 Das Frontend ist anschliessend unter localhost:4200 verfügbar.
