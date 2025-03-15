@@ -57,3 +57,15 @@ _Den **frontend-Ordner** mit einer IDE öffnen (Empfehlung: WebStorm)_
 
 Das Frontend lässt sich mit folgendem Command starten: `ng serve`.
 Das Frontend ist anschliessend unter localhost:4200 verfügbar.
+
+## DB-Dump lokal aufsetzen
+### Dump abholen
+Unter folgenden URL's sind die Dumps verfügbar (werden jeweils alle 30min. erstellt und nach 7 Tagen gelöscht):
+- https://stage-backups-rateit.pm4.init-lab.ch/db/
+- https://backups-rateit.pm4.init-lab.ch/db/
+
+Die URL's sind passwortgeschützt: falls es vergessen wurde bei Achille melden.
+Dump kann direkt im Browser heruntergeladen werden und dann im Ordner infrastructure/docker/dumps platziert werden.
+### Dump mit Docker auf DB spielen
+ACHTUNG: Die DB muss am laufen sein im Docker.
+Mittels folgendem CMD kann das Dump erneut reingespielt werden, in infrastructure/docker ausführen (ACHTUNG es werden alle Daten gelöscht und überschrieben): `docker compose -f .\docker-compose-dev.yaml up mongo-import-dump`
