@@ -144,8 +144,9 @@ Abwesend:
 ## Notizen
 
 ## Fragerunde
-- User Frontends minimalistisch ok? Später Design von Rit Team übernehmen?
+- User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
 - Wie gehen wir mit Übersetzungen/Sprachen um?
+- Benutzerflow Frontend?
 - Login state in Angular?
 
 ## Ziele
