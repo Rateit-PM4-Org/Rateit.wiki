@@ -22,6 +22,39 @@ Die folgenden Jobs sind aktuell aktiv:
 
 Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen fehlerfrei laufen müssen). Beim Merge werden dann die neuen Docker-Images erstellt.
 
+# Kubernetes-Deployment
+Das Deployment wird über Kubernetes-Resourcen sichergestellt aus dem Ordner infrastructure/kubernetes:
+- base: Basis-Definition
+- production: Anpassungen/Patches für die Production-Umgebung
+- staging: Anpassungen/Patches für die Staging-Umgebung
+
+## Base
+- api: Beinhaltet ein Deployment+Service+Ingress für die API
+- backup_access: Stellt die Backups aus backup_pvc im Web mit Auth zur Verfügung
+- backup_db_job: CronJob, um die DB zu backupen auf backup_pvc
+- db: Beinhaltet ein StatefulSet+Service für die DB. Persistent über ein PVC.
+- frontend: Beinhaltet ein Deployment+Service+Ingress für das Frontend
+- kustomization: Führt alle Files zusammen und definiert ConfigMaps (Env-Variablen)
+
+## Staging
+- Patches: Images für API/Frontend auf Tag stage, URL-Anpassungen  
+URL's:
+- https://stage-api-rateit.pm4.init-lab.ch/
+- https://stage-frontend-rateit.pm4.init-lab.ch/
+- https://stage-backups-rateit.pm4.init-lab.ch/
+
+## Production
+- Patches: Images für API/Frontend auf Tag stage, URL-Anpassungen  
+URL's:
+- https://api-rateit.pm4.init-lab.ch/
+- https://rateit.pm4.init-lab.ch/
+- https://backups-rateit.pm4.init-lab.ch/
+
+# ArgoCD
+Im wesentlichen wird anhand zweier Projekte im ArgoCD der aktuelle Stand auf dem Main/Stage-Branch synchronisiert.  
+Änderungen an den Umgebungen werden durch ArgoCD automatisch angewendet.  
+Es werden jedoch keine Resourcen standardmässig gelöscht (dies kann man manuell übers Dashboard dann ausführen: https://argocd.pm4.init-lab.ch/
+
 # Lokale Entwicklungsumgebung aufbauen
 
 ## Voraussetzungen
