@@ -125,3 +125,27 @@ Micha, Michèle, Pascal, Samuel:
 
 
 ---
+
+Datum: 18.3.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
+
+## Fragerunde
+- User Frontends minimalistisch ok? Später Design von Rit Team übernehmen?
+- Wie gehen wir mit Übersetzungen/Sprachen um?
+- Login state in Angular?
+
+## Ziele
