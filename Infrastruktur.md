@@ -28,6 +28,11 @@ Das Deployment wird über Kubernetes-Resourcen sichergestellt aus dem Ordner inf
 - production: Anpassungen/Patches für die Production-Umgebung
 - staging: Anpassungen/Patches für die Staging-Umgebung
 
+Ziel ist die möglichst vollständige Definition in diesen Files damit das Deployment reproduzierbar ist.
+Es ist z.B. also nicht möglich die DB manuell zu bearbeiten auf den Live-Umgebungen.
+Ausnahme:
+- Secrets müssen manuell verwaltet werden direkt im Cluster (da diese nicht im Git-Repo sein dürfen).
+
 ## Base
 - api: Beinhaltet ein Deployment+Service+Ingress für die API
 - backup_access: Stellt die Backups aus backup_pvc im Web mit Auth zur Verfügung
