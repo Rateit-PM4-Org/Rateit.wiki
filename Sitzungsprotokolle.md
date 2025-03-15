@@ -140,13 +140,24 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+### Fragen Thematisch
+- Wie gehen wir mit Übersetzungen/Sprachen um?
+- Wie soll gereviewed werden?
+### Infrastruktur Infos
+- Hat das aufsetzen bei allen lokal funktioniert?
+- Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
+- Ich kann sonst kurz den Ablauf eines kleinen Merges zeigen.
+- Ablauf grunds: neuer Branch aus stage -> implementieren -> pull-request zu stage -> review, mergen -> stage-umgebung überprüfen -> falls gut zu main
+- möglichst kurzlebige Branches (was nicht schadet immer commiten), immer tests aber mitmergen
+=> Bei Problemen komischen Dingen melden (es gibt Einschränkungen beim Mergen etc, kann ich oder Samuel überschreiben falls nötig)
+### Fragen Technisch
+- User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
+- Benutzerflow Frontend?
+- Login state in Angular?
 
 ## Notizen
 
 ## Fragerunde
-- User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
-- Wie gehen wir mit Übersetzungen/Sprachen um?
-- Benutzerflow Frontend?
-- Login state in Angular?
+
 
 ## Ziele
