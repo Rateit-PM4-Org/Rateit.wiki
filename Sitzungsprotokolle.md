@@ -134,10 +134,10 @@ Teilnehmer*innen:
 - Micha Mettler
 - Michèle Berger
 - Nicolas Zillig
-- Pascal Küng
 - Samuel Kreyenbühl
 
 Abwesend:
+- Pascal Küng
 
 ## Agenda
 ### Retrospektive Sprint 1
@@ -154,43 +154,50 @@ Flexible Termine, wurden gut eingehalten
 Sitzungsleitung anders zuweisen
 Jeder Inputs für Meetings liefern (aktuell begrenzt wegen Iterationsinhalt)(Agenda)
 ### Fragen Thematisch
-- Wie gehen wir mit Übersetzungen/Sprachen um?
+Wie gehen wir mit Übersetzungen/Sprachen um?
 
-Analyse durch Micha
-Standardsprache: Englisch
-- Wie soll gereviewed werden?
+- Analyse durch Micha
+- Standardsprache: Englisch
+Wie soll gereviewed werden?
 
-4-Augen Prinzip
-- Sollen wir noch Story-Points für UserStories vergeben (dann kann man auch gut Sprint-Statistiken machen)
+- 4-Augen Prinzip
+Sollen wir noch Story-Points für UserStories vergeben (dann kann man auch gut Sprint-Statistiken machen)
 
-Lassen wir aktuell weg
+- Lassen wir aktuell weg
 ### Infrastruktur Infos (Achille)
-- Hat das aufsetzen bei allen lokal funktioniert?
+Hat das aufsetzen bei allen lokal funktioniert?
 
-2 noch nicht sicher, rest ok
-- Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
-- Ich kann sonst kurz den Ablauf eines kleinen Merges zeigen.
-- Ablauf grundsätzlich: neuer Branch aus stage -> implementieren -> pull-request zu stage -> review, mergen -> stage-umgebung überprüfen -> falls gut von stage zu main
-- möglichst kurzlebige Branches (was nicht schadet immer commiten), immer tests aber mitmergen
+- 2 noch nicht sicher, rest ok
+Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
+Ich kann sonst kurz den Ablauf eines kleinen Merges zeigen.
+Ablauf grundsätzlich: neuer Branch aus stage -> implementieren -> pull-request zu stage -> review, mergen -> stage-umgebung überprüfen -> falls gut von stage zu main
+möglichst kurzlebige Branches (was nicht schadet immer commiten), immer tests aber mitmergen
 => Bei Problemen/komischen Dingen melden (es gibt Einschränkungen beim Mergen etc, kann Achille oder Samuel überschreiben falls nötig)
 ### Fragen Technisch
-- User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
+User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
 
-Ziel: 1.Woche Rit Team Fokus auf Frontend, User Team Fokus auf Backend (API/DB). 2.Woche Wechsel
-- Benutzerflow Frontend?
-Subpages
-- Login state in Angular?
+- Ziel: 1.Woche Rit Team Fokus auf Frontend, User Team Fokus auf Backend (API/DB). 2.Woche Wechsel
+Benutzerflow Frontend?
 
-Authguard locks, redirect
-State kann an Subkomponenten weitergegeben werden
-- Component Library?
+- Subpages
+Login state in Angular?
 
-Ionic?
-Mobile-First
+- Authguard locks, redirect
+- State kann an Subkomponenten weitergegeben werden
+Component Library?
+
+- Ionic?
+- Mobile-First
 ### Planning Sprint 2
-- Was wird in diesem Sprint gemacht?
+Was wird in diesem Sprint gemacht?
 
-Bereits entschiedene 3 User Storys:
+- Bereits entschiedene 3 User Storys:
+Achille, Nicolas, Fabio: 
+- [Profil erstellen und anmelden #65](https://github.com/Rateit-PM4-Org/Rateit/issues/65)
+
+Micha, Michèle, Pascal, Samuel: 
+- [Erfassen eines Rit #48](https://github.com/Rateit-PM4-Org/Rateit/issues/48)
+- [Bewerten eines Rit #52](https://github.com/Rateit-PM4-Org/Rateit/issues/52)
 
 ## Notizen
 Sitzungsleitung nächstes Meeting: Samuel
@@ -198,5 +205,5 @@ Sitzungsleitung nächstes Meeting: Samuel
 
 
 ## Ziele
-User Story Implementation begonnen
-C4 begonnen: Samuel, Fabio
+- User Story Implementation begonnen
+- C4 begonnen: Samuel, Fabio
