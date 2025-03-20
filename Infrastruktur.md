@@ -83,7 +83,8 @@ Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten 
 ### API einrichten
 _Den **api-Ordner** mit einer IDE öffnen (Empfehlung: IntelliJ)_  
 
-Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: `bootRunDev`.
+Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: `bootRun`.  
+Hier müssen noch zusätzlich die beiden Profiles dev und default ins environment eingeplegt werden: SPRING_PROFILES_ACTIVE=dev,default  
 Die API ist anschliessend unter localhost:8000 verfügbar.
 
 ### Angular installieren
