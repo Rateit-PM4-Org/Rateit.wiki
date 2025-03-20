@@ -214,3 +214,16 @@ Sitzungsleitung nächstes Meeting: Samuel
 ## Ziele
 - User Story Implementation begonnen
 - C4 begonnen: Samuel, Fabio
+
+---
+# Sitzungsprotokoll - Weekly Sprint 2
+Datum: 27.03.2025
+
+Teilnehmer*innen:
+
+
+Abwesend:
+
+
+## Agenda
+- Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136
