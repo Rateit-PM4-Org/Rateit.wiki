@@ -72,7 +72,7 @@ Input Pascal:
 - Michèle: User Stories ableiten (in Form von Issues)
 - Achille & Nicolas: Weiter an den Infrastruktur
 
-# Template Sitzungsprotokoll - Sprint 1
+# Sitzungsprotokoll - Sprint 1
 Datum: 13.03.2025
 
 Teilnehmer*innen:
@@ -125,8 +125,8 @@ Micha, Michèle, Pascal, Samuel:
 
 
 ---
-
-Datum: 18.3.2025
+# Sitzungsprotokoll - Retrospektive Sprint 1/Planning Sprint 2
+Datum: 20.03.2025
 
 Teilnehmer*innen:
 - Achille Hünenberger
@@ -140,10 +140,14 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+### Retrospektive Sprint 1
+- Was wurde erreicht?
+- Was hat gut funktioniert?
+- Was kann verbessert werden?
 ### Fragen Thematisch
 - Wie gehen wir mit Übersetzungen/Sprachen um?
 - Wie soll gereviewed werden?
-### Infrastruktur Infos
+### Infrastruktur Infos (Achille)
 - Hat das aufsetzen bei allen lokal funktioniert?
 - Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
 - Ich kann sonst kurz den Ablauf eines kleinen Merges zeigen.
@@ -154,6 +158,8 @@ Abwesend:
 - User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
 - Benutzerflow Frontend?
 - Login state in Angular?
+### Planning Sprint 2
+- Was wird in diesem Sprint gemacht?
 
 ## Notizen
 
