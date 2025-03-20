@@ -147,6 +147,7 @@ Abwesend:
 ### Fragen Thematisch
 - Wie gehen wir mit Übersetzungen/Sprachen um?
 - Wie soll gereviewed werden?
+- Sollen wir noch Story-Points für UserStories vergeben (dann kann man auch gut Sprint-Statistiken machen)
 ### Infrastruktur Infos (Achille)
 - Hat das aufsetzen bei allen lokal funktioniert?
 - Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
