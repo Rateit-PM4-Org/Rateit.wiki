@@ -142,24 +142,31 @@ Abwesend:
 ## Agenda
 ### Retrospektive Sprint 1
 - Was wurde erreicht?
+
 Infrastruktur aufgebaut
 Dokumentationen gut aufgebaut
 - Was hat gut funktioniert?
+
 Effiziente Feature und Aufteilungs Entscheidung
 Flexible Termine, wurden gut eingehalten
 - Was kann verbessert werden?
+
 Sitzungsleitung anders zuweisen
 Jeder Inputs für Meetings liefern (aktuell begrenzt wegen Iterationsinhalt)(Agenda)
 ### Fragen Thematisch
 - Wie gehen wir mit Übersetzungen/Sprachen um?
+
 Analyse durch Micha
 Standardsprache: Englisch
 - Wie soll gereviewed werden?
+
 4-Augen Prinzip
 - Sollen wir noch Story-Points für UserStories vergeben (dann kann man auch gut Sprint-Statistiken machen)
+
 Lassen wir aktuell weg
 ### Infrastruktur Infos (Achille)
 - Hat das aufsetzen bei allen lokal funktioniert?
+
 2 noch nicht sicher, rest ok
 - Fertig aufgesetzt mit ArgoCD/persistente Datenbank/Backups abholen und halbwegs dokumentiert.
 - Ich kann sonst kurz den Ablauf eines kleinen Merges zeigen.
@@ -168,17 +175,21 @@ Lassen wir aktuell weg
 => Bei Problemen/komischen Dingen melden (es gibt Einschränkungen beim Mergen etc, kann Achille oder Samuel überschreiben falls nötig)
 ### Fragen Technisch
 - User Frontends minimalistisch ok bei Login/Usermgmt? Später Design von Rit Team übernehmen?
+
 Ziel: 1.Woche Rit Team Fokus auf Frontend, User Team Fokus auf Backend (API/DB). 2.Woche Wechsel
 - Benutzerflow Frontend?
 Subpages
 - Login state in Angular?
+
 Authguard locks, redirect
 State kann an Subkomponenten weitergegeben werden
 - Component Library?
+
 Ionic?
 Mobile-First
 ### Planning Sprint 2
 - Was wird in diesem Sprint gemacht?
+
 Bereits entschiedene 3 User Storys:
 
 ## Notizen
