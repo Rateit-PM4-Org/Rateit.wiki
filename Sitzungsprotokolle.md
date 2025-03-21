@@ -226,4 +226,5 @@ Abwesend:
 
 
 ## Agenda
-- Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136
+- Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136 (Micha)
+- Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
