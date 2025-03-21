@@ -88,7 +88,9 @@ Hier müssen noch zusätzlich die beiden Profiles dev und default ins environmen
 Die API ist anschliessend unter localhost:8000 verfügbar.
 
 ### Angular installieren
-- Folgenden Command ausführen: `npm install -g @angular/cli`
+- Folgende Commands ausführen:
+`npm install -g @angular/cli`
+`npm install -g @ionic/cli`
 - Überprüfen der Installation mit Command: `ng version`
 
 ### Frontend einrichten
