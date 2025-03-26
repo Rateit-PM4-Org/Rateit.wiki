@@ -226,8 +226,9 @@ Abwesend:
 
 
 ## Agenda
-- Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136 (Micha)
 - Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
+- Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136 (Micha)
 - Stand Iteration 2: wie siehts aus, bei uns siehts nach etwas Verzug aus (Achille)?
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
 - Wer macht das Review nächste Woche (Achille)?
+- Vorstellung Angular/Ionic Setup https://github.com/Rateit-PM4-Org/Rateit/pull/160 (Micha)
