@@ -230,3 +230,4 @@ Abwesend:
 - Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
 - Stand Iteration 2: wie siehts aus, bei uns siehts nach etwas Verzug aus (Achille)?
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
+- Wer macht das Review nächste Woche (Achille)?
