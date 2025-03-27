@@ -227,6 +227,7 @@ Abwesend:
 
 ## Agenda
 - Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
+- Stand C4 (Samuel, Fabio)
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
 - Kurze Vorstellung Endpunkte/Service/Business in der API integrieren (Achille)
 - Vorstellung Angular/Ionic Setup https://github.com/Rateit-PM4-Org/Rateit/pull/160 (Micha)
