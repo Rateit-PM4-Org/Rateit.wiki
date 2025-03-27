@@ -234,7 +234,7 @@ Abwesend:
 ## Agenda
 - Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
 - Stand C4 (Samuel, Fabio)
--- noch nicht begonnen, wäre gut wenn vorhanden bis 03.04.2025
+	- noch nicht begonnen, wäre gut wenn vorhanden bis 03.04.2025
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
 - Kurze Vorstellung Endpunkte/Service/Business in der API integrieren (Achille)
 - Vorstellung Angular/Ionic Setup https://github.com/Rateit-PM4-Org/Rateit/pull/160 (Micha)
@@ -244,19 +244,19 @@ Abwesend:
 
 ## Notizen
 - Projektreview:
--- User: Nicolas
--- Rit: Samuel
+	- User: Nicolas
+	- Rit: Samuel
 
 ## Fragerunde
 - Wann Abgabe Bewertungsraster?
 - Wer merged PRs?
--- Grundsätzlich Ersteller, nicht Reviewer
+	- Grundsätzlich Ersteller, nicht Reviewer
 - Bumps mergebar?
--- Ja, müssen einfach auch geprüft werden
+	- Ja, müssen einfach auch geprüft werden
 - Multilanguage
--- am besten von Anfang an mit einbauen
+	- am besten von Anfang an mit einbauen
 - Stand Iteration 2?
--- Beide Teams etwas in Verzug
+	- Beide Teams etwas in Verzug
 
 ## Ziele
 - C4 fertigstellen
