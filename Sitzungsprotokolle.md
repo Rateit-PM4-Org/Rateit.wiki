@@ -278,7 +278,7 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
-
+- State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
 ## Notizen
 
 ## Fragerunde
