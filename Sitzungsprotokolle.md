@@ -220,7 +220,13 @@ Sitzungsleitung nächstes Meeting: Samuel
 Datum: 27.03.2025
 
 Teilnehmer*innen:
-
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Samuel Kreyenbühl
+- Pascal Küng
 
 Abwesend:
 
@@ -228,12 +234,50 @@ Abwesend:
 ## Agenda
 - Projektskizzenfeedback erhalten: wie siehts mit dem sprachlichen Produkt aus (Achille)?
 - Stand C4 (Samuel, Fabio)
+-- noch nicht begonnen, wäre gut wenn vorhanden bis 03.04.2025
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
 - Kurze Vorstellung Endpunkte/Service/Business in der API integrieren (Achille)
 - Vorstellung Angular/Ionic Setup https://github.com/Rateit-PM4-Org/Rateit/pull/160 (Micha)
 - Multi Language Support Angular https://github.com/Rateit-PM4-Org/Rateit/issues/136 (Micha)
 - Stand Iteration 2: wie siehts aus, bei uns siehts nach etwas Verzug aus (Achille)?
 - Wer macht das Review nächste Woche (Achille)?
+
+## Notizen
+- Projektreview:
+-- User: Nicolas
+-- Rit: Samuel
+
+## Fragerunde
+- Wann Abgabe Bewertungsraster?
+- Wer merged PRs?
+-- Grundsätzlich Ersteller, nicht Reviewer
+- Bumps mergebar?
+-- Ja, müssen einfach auch geprüft werden
+- Multilanguage
+-- am besten von Anfang an mit einbauen
+- Stand Iteration 2?
+-- Beide Teams etwas in Verzug
+
+## Ziele
+- C4 fertigstellen
+- Bereit für Projektreview
+
+----
+# Sitzungsprotokoll - Weekly Sprint 3
+Datum: 03.03.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
 
 ## Notizen
 
