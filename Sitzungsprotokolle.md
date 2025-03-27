@@ -231,4 +231,5 @@ Abwesend:
 - Stand Iteration 2: wie siehts aus, bei uns siehts nach etwas Verzug aus (Achille)?
 - Reviewing und Integration: lieber kleinere Teile reviewen lassen und integrieren (Achille).
 - Wer macht das Review nächste Woche (Achille)?
+- Kurze Vorstellung Endpunkte/Service/Business in der API integrieren (Achille)
 - Vorstellung Angular/Ionic Setup https://github.com/Rateit-PM4-Org/Rateit/pull/160 (Micha)
