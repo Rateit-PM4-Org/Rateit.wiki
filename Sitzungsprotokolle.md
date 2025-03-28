@@ -279,6 +279,7 @@ Abwesend:
 
 ## Agenda
 - State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
+- Repriorisierung: SSO + Passwort-Reset, konnte nicht in dieser Iteration gemacht werden, zeitlich (Achille)
 ## Notizen
 
 ## Fragerunde
