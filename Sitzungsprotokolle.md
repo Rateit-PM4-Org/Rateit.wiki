@@ -278,8 +278,13 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+- Review 2
 - State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
 - Repriorisierung: SSO + Passwort-Reset, konnte nicht in dieser Iteration gemacht werden, zeitlich [#175](https://github.com/Rateit-PM4-Org/Rateit/issues/175) [#176](https://github.com/Rateit-PM4-Org/Rateit/issues/176) (Achille)
+- Backlock refinement: fokus nochmals mehr auf die Demo setzen und uns klar werden, was das Ziel ist (Samuel)
+- Achile möchte mehr backend machen, ne... weniger frontend :)
+- C4 erklären und in Doku einbetten (Samuel, Fabio)
+
 ## Notizen
 
 ## Fragerunde
