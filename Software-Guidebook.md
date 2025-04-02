@@ -102,6 +102,52 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 
 ## 6. Architektur
 
+### Architekturübersicht
+
+Die Architektur der Bewertungsplattform "Rateit" basiert auf einer containerisierten Microservice-Architektur, die auf einer Kubernetes-Plattform betrieben wird. Die Anwendung ist in drei zentrale Komponenten unterteilt: Frontend, Backend und Datenbank. Die Bereitstellung erfolgt über eine CI/CD-Pipeline mit GitHub Workflows und ArgoCD. Ziel ist eine hohe Verfügbarkeit, Skalierbarkeit und einfache Wartbarkeit.
+
+#### Frontend
+
+Das Frontend ist eine Single-Page-Anwendung (SPA), die mit Angular und Ionic entwickelt wird. Angular bietet eine reaktive Benutzeroberfläche, während Ionic die Optimierung für mobile Geräte ermöglicht. Nginx dient als HTTP-Server, um die Anwendung auszuliefern. Das Frontend kommuniziert über eine REST-API mit dem Backend.
+
+#### Backend
+
+Das Backend ist eine REST-API, die mit SpringBoot und Java umgesetzt wird. Gradle wird als Build-Tool verwendet. Die API ermöglicht CRUD-Operationen für Bewertungen und Nutzerprofile. Zudem werden E-Mails über einen externen Mail-Service (Google Mail) versendet. Das Backend kommuniziert mit der MongoDB-Datenbank, um Bewertungsdaten abzurufen und zu speichern.
+
+#### Datenbank
+
+Die Plattform nutzt MongoDB als dokumentenbasierte NoSQL-Datenbank zur Speicherung von Bewertungen und Nutzerinformationen. MongoDB bietet Flexibilität bei der Speicherung strukturierter und unstrukturierter Daten. Die Datenbank ist in einem eigenen Docker-Container gekapselt und persistent über ein Kubernetes PVC (Persistent Volume Claim) gesichert. Regelmässige Backups werden über CronJobs auf einem separaten Volume erstellt.
+
+### CI/CD und Deployment
+
+Die CI/CD-Pipeline setzt auf GitHub Workflows und ArgoCD zur Automatisierung. GitHub Workflows führen Unit-Tests, Integrations-Tests und Code-Analysen (SonarCloud) für das Frontend und Backend aus. Nach erfolgreichem Testlauf werden Docker-Images erstellt und in die entsprechenden Umgebungen (Stage/Produktion) ausgerollt.
+
+- **CI-Workflows:** Testen die API (Java) und das Frontend (Angular) bei jedem Push auf die geschützten Branches `main` und `stage`.
+- **CD-Workflows:** Aktualisieren die Docker-Images und verteilen diese auf die Produktions- und Staging-Umgebungen.
+- **Branch Protection:** Nur nach erfolgreichem CI-Test dürfen Änderungen auf die geschützten Branches gemerged werden.
+    
+### Kubernetes-Deployment
+
+Die Kubernetes-Umgebung enthält die folgenden Ressourcen:
+
+- **Deployments:** Für die API und das Frontend.
+- **StatefulSets:** Für die MongoDB-Datenbank.
+- **CronJobs:** Für regelmässige Backups der Datenbank.
+- **Services und Ingress:** Zur Exposition der Webanwendung und zur Zugänglichkeit der API.
+- **ArgoCD:** Synchronisiert die Cluster-Konfiguration mit dem Repository, um den aktuellen Stand der Anwendungen sicherzustellen.
+    
+
+### C4-Diagramm
+
+Das C4-Diagramm dient zur Visualisierung der Systemarchitektur und bietet eine mehrstufige Darstellung der Komponenten und deren Interaktionen.
+
+- **Level 1: Kontextdiagramm:** Stellt die Interaktion zwischen den Hauptakteuren und dem System dar. Es zeigt, wie Nutzer, externe Systeme und die Anwendung miteinander verbunden sind.
+- **Level 2: Containerdiagramm:** Zeigt die internen Komponenten des Systems und deren Kommunikation. Es veranschaulicht die Container (Frontend, Backend, Datenbank) und deren Schnittstellen sowie die Infrastruktur zur Bereitstellung der Anwendung.
+    
+Die Detailinformationen zu den einzelnen Komponenten und deren Verbindungen sind direkt im Diagramm vermerkt.
+
+![Rateit_C4 drawio](https://github.com/user-attachments/assets/f72d38a3-678d-4f64-8c71-e85ee4ba4ea7)
+
 ## 7. Externe Schnittstellen
 
 ## 8. Code
