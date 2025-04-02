@@ -141,8 +141,8 @@ Die Kubernetes-Umgebung enthält die folgenden Ressourcen:
 
 Das C4-Diagramm dient zur Visualisierung der Systemarchitektur und bietet eine mehrstufige Darstellung der Komponenten und deren Interaktionen.
 
-- **Level 1: Kontextdiagramm:** Stellt die Interaktion zwischen den Hauptakteuren und dem System dar. Es zeigt, wie Nutzer, externe Systeme und die Anwendung miteinander verbunden sind.
-- **Level 2: Containerdiagramm:** Zeigt die internen Komponenten des Systems und deren Kommunikation. Es veranschaulicht die Container (Frontend, Backend, Datenbank) und deren Schnittstellen sowie die Infrastruktur zur Bereitstellung der Anwendung.
+- **Level 1: Kontextdiagramm:** Stellt die Interaktion zwischen den Hauptakteuren und dem System dar. Es zeigt, wie Nutzer\*innen, externe Systeme und die Anwendung miteinander verbunden sind.
+- **Level 2: Containerdiagramm:** Zeigt die internen Komponenten des Systems und deren Kommunikation. Es beschreibt die Container (Frontend, Backend, Datenbank) und deren Schnittstellen sowie die Infrastruktur zur Bereitstellung der Anwendung.
     
 Die Detailinformationen zu den einzelnen Komponenten und deren Verbindungen sind direkt im Diagramm vermerkt.
 
