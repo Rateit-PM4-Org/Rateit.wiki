@@ -263,7 +263,7 @@ Abwesend:
 - Bereit für Projektreview
 
 ----
-# Sitzungsprotokoll - Weekly Sprint 3
+# Sitzungsprotokoll - Retrospektive Sprint 2/Planning Sprint 3
 Datum: 03.03.2025
 
 Teilnehmer*innen:
@@ -282,7 +282,7 @@ Abwesend:
 - Retrospektive Sprint 2 (Achille)
 - State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
 - Repriorisierung: SSO + Passwort-Reset, konnte nicht in dieser Iteration gemacht werden, zeitlich [#175](https://github.com/Rateit-PM4-Org/Rateit/issues/175) [#176](https://github.com/Rateit-PM4-Org/Rateit/issues/176) (Achille)
-- Backlock refinement: fokus nochmals mehr auf die Demo setzen und uns klar werden, was das Ziel ist (Samuel)
+- Backlog refinement: fokus nochmals mehr auf die Demo setzen und uns klar werden, was das Ziel ist (Samuel)
 - Achile möchte mehr backend machen, ne... weniger frontend :)
 - C4 erklären und in Doku einbetten (Samuel, Fabio)
 - Planning Sprint 3
