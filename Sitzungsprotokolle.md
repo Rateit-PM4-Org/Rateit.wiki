@@ -279,13 +279,25 @@ Abwesend:
 
 ## Agenda
 - Review 2
+- Retrospektive Sprint 2 (Achille)
 - State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
 - Repriorisierung: SSO + Passwort-Reset, konnte nicht in dieser Iteration gemacht werden, zeitlich [#175](https://github.com/Rateit-PM4-Org/Rateit/issues/175) [#176](https://github.com/Rateit-PM4-Org/Rateit/issues/176) (Achille)
 - Backlock refinement: fokus nochmals mehr auf die Demo setzen und uns klar werden, was das Ziel ist (Samuel)
 - Achile möchte mehr backend machen, ne... weniger frontend :)
 - C4 erklären und in Doku einbetten (Samuel, Fabio)
+- Planning Sprint 3
 
 ## Notizen
+### Retrospektive Sprint 2
+
+Was wurde erreicht?
+
+
+Was hat gut funktioniert?
+
+
+Was kann verbessert werden?
+
 
 ## Fragerunde
 
