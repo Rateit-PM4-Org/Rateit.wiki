@@ -264,7 +264,7 @@ Abwesend:
 
 ----
 # Sitzungsprotokoll - Retrospektive Sprint 2/Planning Sprint 3
-Datum: 03.03.2025
+Datum: 03.04.2025
 
 Teilnehmer*innen:
 - Achille Hünenberger
@@ -272,10 +272,10 @@ Teilnehmer*innen:
 - Micha Mettler
 - Michèle Berger
 - Nicolas Zillig
-- Pascal Küng
 - Samuel Kreyenbühl
 
 Abwesend:
+- Pascal Küng
 
 ## Agenda
 - Review 2
@@ -284,7 +284,7 @@ Abwesend:
 - State-Management Angular: kurze Demo + Architekturentscheid (Micha + Achille)
 - Repriorisierung: SSO + Passwort-Reset, konnte nicht in dieser Iteration gemacht werden, zeitlich [#175](https://github.com/Rateit-PM4-Org/Rateit/issues/175) [#176](https://github.com/Rateit-PM4-Org/Rateit/issues/176) (Achille)
 - Backlog refinement: fokus nochmals mehr auf die Demo setzen und uns klar werden, was das Ziel ist (Samuel)
-- Achile möchte mehr backend machen, ne... weniger frontend :)
+- Achille möchte mehr backend machen, ne... weniger frontend :)
 - C4 erklären und in Doku einbetten (Samuel, Fabio)
 - Planning Sprint 3
 
@@ -292,14 +292,28 @@ Abwesend:
 ### Retrospektive Sprint 2
 
 Was wurde erreicht?
-
+- login funktional fertig
+- rit create backend & frontend komponenten fertig (ohne Bilder)
+- rate-limiting
+- reproducable builds
 
 Was hat gut funktioniert?
-
+- Teamwork
+- Sitzungsleitung gewechselt
+- Agenda vor Meetings befüllt
 
 Was kann verbessert werden?
+- nicht vollständige Features nicht zeigen/ausblenden (Micha)
+	- Featureflags in Frontend
+- Featurepriorisierung auf Demo ausrichten (Samuel)
+- Kanban Board besser pflegen (Samuel)
+- Experten für Frontend und Backend (Micha und Achille)
 
+### Sonstiges
+- Achille mehr ins Backend (mehr Knowledge)
 
 ## Fragerunde
 
 ## Ziele
+- featureflag einbauen, ob in frontend zeigen
+- DoD und DoR definieren (Fabio)
