@@ -161,3 +161,15 @@ Die Detailinformationen zu den einzelnen Komponenten und deren Verbindungen sind
 ## 12. Operation und Support
 
 ## 13. Entscheidungs-Logbuch
+### 13.1. Frontend
+
+Für das Frontend wurde sich für Typescript mit Angular entschieden. Dafür gab es verschiedene Gründe. Zum einen sind alle Teammitglieder mit Javascript vertraut, dementsprechend ist die Sprache Typescript als Weiterentwicklung von Javascript für das gesamte Team gut verständlich. Angular bietet als Framework gute Voraussetzungen für ein modernes Frontend. Ausserdem hat ein Teammitglied bereits einiges an Erfahrung mit Angular gesammelt und kann somit als Experte den Rest des Teams unterstützen.
+Um das Design des UIs möglichst Mobile-First gestalten zu können, werden die HTMLs mit ionic geschrieben.
+
+### 13.2. Backend
+
+Im Backend wird Java mit dem Springboot Framework als API genutzt. Es wurden noch über andere Sprachen dafür diskutiert, u.A Python, aber da ein Teammitglied bereits einige Erfahrung mit Springboot hat und es sehr gut mit Angular im Frontend vereinbar ist, konnte diese Entscheidung relativ schnell gefällt werden.
+
+### 13.3. Datenbank
+
+Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank entschieden, da die gespeicherten Daten des RateIt-Projektes keine wirklichen relationalen Abhängigkeiten haben. Dementsprechend wurde sich für eine Datenspeicherung mit MongoDB entschieden, da sich diese Technologie gut dafür eignet, json Dateien zu speichern und einfach zu handhaben ist.
