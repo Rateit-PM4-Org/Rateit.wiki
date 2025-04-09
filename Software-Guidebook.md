@@ -173,3 +173,15 @@ Im Backend wird Java mit dem Springboot Framework als API genutzt. Es wurden noc
 ### 13.3. Datenbank
 
 Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank entschieden, da die gespeicherten Daten des RateIt-Projektes keine wirklichen relationalen Abhängigkeiten haben. Dementsprechend wurde sich für eine Datenspeicherung mit MongoDB entschieden, da sich diese Technologie gut dafür eignet, json Dateien zu speichern und einfach zu handhaben ist.
+
+### 13.4. Containers
+
+Die Applikation wird in 3 verschiedene Docker Containers unterteilt. Somit können die drei Komponenten Frontend, Backend und Datenbank je in einem separaten Container laufen und sind somit lose voneinander gekoppelt. Dies garantiert eine einfache Wart- und Erweiterbarkeit der einzelnen Komponenten und somit der gesamten Applikation.
+
+### 13.5. Kubernetes
+
+Die Applikation läuft auf einem Kubernetes Cluster, welcher so konfiguriert ist, dass jede Komponente ohne Unterbruch läuft.
+
+### 13.6. Umgebungen
+
+Es sind 3 Umgebungen aktiv. Jedes Teammitglied hat eine lokal laufende Entwicklungsumgebung, zusätzlich läuft auf dem Kubernetes Cluster eine Staging Umgebung, auf welches End-to-End Tests durchgeführt werden können. Die dritte Umgebung ist die produktive Umgebung, welche auch auf dem Kubernetes Cluster läuft. Diese repräsentiert jederzeit einen lauffähigen Stand der Applikation, welche alle umgesetzten Features enthält.
