@@ -336,15 +336,28 @@ Abwesend:
 
 ## Agenda
 - Landing-Page, wie gehts weiter? Hat Fabio/Pascal Zeit für Programmierung? (Achille)
+	- Fabio/Pascal machen Landingpage (Ziel Ende April fertig)
 - Architekturentscheide, müsste man überarbeiten (Achille)
+	- Bilateral besprechen (Nicolas)
 - DoD/DoR => ins SoftwareGuideBook, so ok? (Achille)
+	- Kapitel "Verwendete Prinzipien"
 - Planung Ende des Sprints, Tasks verteilen (Achille)
-- Kommunikation über neue features (zb. create button erst nach login sichtbar) kommunizieren. Wir?
+- Kommunikation über neue features (zb. create button erst nach login sichtbar) kommunizieren. Wie?
+	- bei Bilateralem: in Teams, "technical discussions"
 
 ## Notizen
-
+- Team sollte mehr in Pull-Requests schauen
+	- Idee dahinter: grundsätzliche Übersicht verschaffen
 
 ## Fragerunde
-
+- Software Guide Stand?
 
 ## Ziele
+- Ende April Landing page done (Fabio/Pascal)
+- Software Guidebook refactor (?)
+- DoD/DoR einhalten
+
+## Vorbereitung Reviews
+- Pullrequests bereit am Montagabend (EoD)
+- Merging in Stage Dienstagabend (EoD)
+- Durchführung Review (Micha, Fabio)
