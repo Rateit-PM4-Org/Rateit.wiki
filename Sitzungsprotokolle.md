@@ -336,6 +336,7 @@ Abwesend:
 
 ## Agenda
 - Landing-Page, wie gehts weiter? Hat Fabio/Pascal Zeit für Programmierung? (Achille)
+- Architekturentscheide, müsste man überarbeiten (Achille)
 - DoD/DoR => ins SoftwareGuideBook, so ok? (Achille)
 - Planung Ende des Sprints, Tasks verteilen (Achille)
 
