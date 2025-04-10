@@ -100,6 +100,24 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 
 ## 5. Verwendete Prinzipien
 
+### Definition of Ready
+- Die User Story ist vollständig beschrieben.
+- Das Ziel oder der erwartete Nutzen der User Story ist klar formuliert.
+- Der Kontext der User Story und potenzielle Abhängigkeiten sind nachvollziehbar dokumentiert.
+- Die Akzeptanzkriterien sind definiert und das Team versteht, was genau erfüllt sein muss.
+- Das Team hat eine klare Vorstellung, was beim Review präsentiert werden soll.
+
+### Definition of Done
+- Die User Story ist vollständig umgesetzt und erfüllt die definierten Akzeptanzkriterien.
+- Der Code wurde von mindestens einem weiteren Teammitglied geprüft (Vier-Augen-Prinzip).
+- Alle neuen und geänderten Funktionen wurden umfassend getestet (Unit- und Integrationstests).
+- Die Änderungen wurden erfolgreich in der Staging-Umgebung ausgerollt, die erwartete Funktionalität ist bestätigt.
+- Alle CI/CD-Pipelines (GitHub Workflows) wurden erfolgreich durchlaufen.
+- Fehler aus früheren Implementierungen, die mit der neuen Funktionalität in Zusammenhang stehen, wurden behoben.
+- Die Benutzeroberfläche ist konsistent und entspricht dem Design der Anwendung.
+- Relevante Dokumentationen wurden erstellt bzw. aktualisiert.
+- Nicht mehr benötigter Code und überflüssige Dateien wurden bereinigt.
+
 ## 6. Architektur
 
 ### Architekturübersicht
