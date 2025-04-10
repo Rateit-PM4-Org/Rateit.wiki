@@ -339,6 +339,7 @@ Abwesend:
 - Architekturentscheide, müsste man überarbeiten (Achille)
 - DoD/DoR => ins SoftwareGuideBook, so ok? (Achille)
 - Planung Ende des Sprints, Tasks verteilen (Achille)
+- Kommunikation über neue features (zb. create button erst nach login sichtbar) kommunizieren. Wir?
 
 ## Notizen
 
