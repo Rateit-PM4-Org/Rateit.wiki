@@ -317,3 +317,32 @@ Was kann verbessert werden?
 ## Ziele
 - featureflag einbauen, ob in frontend zeigen
 - DoD und DoR definieren (Fabio)
+
+----
+# Sitzungsprotokoll - Weekly Sprint 3
+Datum: 10.04.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Samuel Kreyenbühl
+- Pascal Küng
+
+Abwesend:
+
+
+## Agenda
+- Landing-Page, wie gehts weiter? Hat Fabio/Pascal Zeit für Programmierung? (Achille)
+- DoD/DoR => ins SoftwareGuideBook, so ok? (Achille)
+- Planung Ende des Sprints, Tasks verteilen (Achille)
+
+## Notizen
+
+
+## Fragerunde
+
+
+## Ziele
