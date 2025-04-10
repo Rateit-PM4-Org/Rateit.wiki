@@ -361,3 +361,35 @@ Abwesend:
 - Pullrequests bereit am Montagabend (EoD)
 - Merging in Stage Dienstagabend (EoD)
 - Durchführung Review (Micha, Fabio)
+
+----
+# Sitzungsprotokoll - Weekly Sprint 4
+Datum: 17.04.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
+### Retrospektive Sprint 3
+
+Was wurde erreicht?
+
+Was hat gut funktioniert?
+
+Was kann verbessert werden?
+
+### Sonstiges
+
+## Fragerunde
+
+## Ziele
