@@ -194,8 +194,13 @@ Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank ent
 
 ### 13.4. Multilanguage
 
-warum nicht (tbd)
+Aktuell wird die Applikation nur mit englischen Texten umgesetzt und wird keine Multilanguage Funktionalitäten besitzen. Dies wurde entschieden, um mehr Zeit für die Implementierung der Features zu sparen. Die Nutzung der App in mehreren Sprachen kann nachträglich ohne viel Aufwand eingebaut werden.
 
 ### 13.5 Web Application
 
-Web & später mobile (tbd)
+Da die Applikation in Zukunft hauptsächlich auf mobilen Geräten laufen soll (z.B um beim Einkauf eine eigene Bewertung eines Produktes nachzuschauen), ist sie Mobile-First. In einem ersten Schritt wird die Applikation dementsprechend als Web-Applikation mit einem Mobile kompatiblen Frontend entwickelt.
+
+### 13.6 Lokal/Global
+
+Für die Umsetzung der Applikation im Rahmen von PM4 ist keine globale Nutzung geplant. D.h. Nutzer können keine Rits oder Bewertungen von anderen Nutzern suchen. Dies aus ähnlichen Gründen wie beim Multilanguage Entscheid, so kann mehr Zeit für die Entwicklung von wichtigen Features aufgewendet werden.
+
