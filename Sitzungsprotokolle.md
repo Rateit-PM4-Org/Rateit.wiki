@@ -383,12 +383,42 @@ Abwesend:
 ### Retrospektive Sprint 3
 
 Was wurde erreicht?
+- Featurepriorisierung auf Demo ausgerichtet
+- Kanban Board besser gepflegt
+- Experten für Frontend und Backend sind bestimmt (Micha und Achille)
+	- nicht gelebt (gut ergeben)
 
 Was hat gut funktioniert?
+- Alle erreichbar, Kommunikation funktioniert
 
 Was kann verbessert werden?
+- Klare Review Deadlines setzen (Auslastung Achille zu hoch)
+	- Tasks über 2 Wochen planen
 
 ### Sonstiges
+
+## Fragerunde
+
+## Ziele
+- Landingpage bis nächstes Review
+
+# Sitzungsprotokoll - Weekly Sprint 5
+Datum: 24.04.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
 
 ## Fragerunde
 
