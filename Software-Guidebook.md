@@ -204,3 +204,6 @@ Da die Applikation in Zukunft hauptsächlich auf mobilen Geräten laufen soll (z
 
 Für die Umsetzung der Applikation im Rahmen von PM4 ist keine globale Nutzung geplant. D.h. Nutzer können keine Rits oder Bewertungen von anderen Nutzern suchen. Dies aus ähnlichen Gründen wie beim Multilanguage Entscheid, so kann mehr Zeit für die Entwicklung von wichtigen Features aufgewendet werden.
 
+### 13.7 Tags
+
+In einem ersten Schritt werden die Tags als reine Strings implementiert. Dies erlaubt dem Team, mehr Zeit und Ressourcen für die Implementierung der Hauptfeatures Rits und Ratings zu verwenden. Diese Tags können zu einem späteren Zeitpunkt (vielleicht ausserhalb von PM4) mit einem konkreten Tagging System mit Tagvorschlägen umzubauen. Dies würde Probleme wie beispielsweise verschiedenen Schreibvarianten desselben Tags und bessere Tag Wartbarkeit lösen.
