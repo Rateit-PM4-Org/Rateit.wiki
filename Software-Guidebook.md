@@ -179,31 +179,32 @@ Die Detailinformationen zu den einzelnen Komponenten und deren Verbindungen sind
 ## 12. Operation und Support
 
 ## 13. Entscheidungs-Logbuch
-### 13.1. Frontend
+Im folgenden Kapitel sind wichtige Entscheidungen erfasst, die als Team in Sitzungen besprochen und im Verlauf des Projektes bestimmt wurden.
+### 13.1. Frontend-Technologie
 
 Für das Frontend wurde sich für Typescript mit Angular entschieden. Dafür gab es verschiedene Gründe. Zum einen sind alle Teammitglieder mit Javascript vertraut, dementsprechend ist die Sprache Typescript als Weiterentwicklung von Javascript für das gesamte Team gut verständlich. Angular bietet als Framework gute Voraussetzungen für ein modernes Frontend. Ausserdem hat ein Teammitglied bereits einiges an Erfahrung mit Angular gesammelt und kann somit als Experte den Rest des Teams unterstützen.
-Um das Design des UIs möglichst mobile-first gestalten zu können, werden die HTMLs mit ionic geschrieben.
+Um das Design des UIs möglichst mobile-first gestalten zu können, wird Ionic als Component-Library eingesetzt.
 
-### 13.2. Backend
+### 13.2. Backend-Technologie
 
 Im Backend wird Java mit dem Springboot Framework als API genutzt. Es wurden noch über andere Sprachen dafür diskutiert, u.A Python, aber da ein Teammitglied bereits einige Erfahrung mit Springboot hat und es sehr gut mit Angular im Frontend vereinbar ist, konnte diese Entscheidung relativ schnell gefällt werden.
 
-### 13.3. Datenbank
+### 13.3. Datenbank-Technologie
 
-Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank entschieden, da die gespeicherten Daten des RateIt-Projektes keine wirklichen relationalen Abhängigkeiten haben. Dementsprechend wurde sich für eine Datenspeicherung mit MongoDB entschieden, da sich diese Technologie gut dafür eignet, json Dateien zu speichern und einfach zu handhaben ist.
+Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank entschieden, da die gespeicherten Daten des RateIt-Projektes keine wirklichen relationalen Abhängigkeiten haben (oder zumindest eher wenige). Dementsprechend wurde sich für eine Datenspeicherung mit MongoDB entschieden, da sich diese Technologie gut dafür eignet, JSON-Dateien zu speichern und einfach zu handhaben ist.
 
-### 13.4. Multilanguage
+### 13.4. Multilanguage-Support
 
-Aktuell wird die Applikation nur mit englischen Texten umgesetzt und wird keine Multilanguage Funktionalitäten besitzen. Dies wurde entschieden, um mehr Zeit für die Implementierung der Features zu sparen. Die Nutzung der App in mehreren Sprachen kann nachträglich ohne viel Aufwand eingebaut werden.
+Aktuell wird die Applikation nur mit englischen Texten umgesetzt und wird keine Multilanguage Funktionalitäten besitzen. Dies wurde entschieden, um mehr Zeit für die Implementierung anderer Features zu haben. Die Nutzung der App in mehreren Sprachen kann nachträglich ohne viel Aufwand eingebaut werden.
 
-### 13.5 Web Application
+### 13.5 Mobile-First Web Application
 
-Da die Applikation in Zukunft hauptsächlich auf mobilen Geräten laufen soll (z.B um beim Einkauf eine eigene Bewertung eines Produktes nachzuschauen), ist sie Mobile-First. In einem ersten Schritt wird die Applikation dementsprechend als Web-Applikation mit einem Mobile kompatiblen Frontend entwickelt.
+Da die Applikation in Zukunft hauptsächlich auf mobilen Geräten laufen soll (z.B um beim Einkauf eine eigene Bewertung eines Produktes nachzuschauen), ist sie Mobile-First. In einem ersten Schritt wird die Applikation dementsprechend als Web-Applikation mit einem Mobile kompatiblen Frontend entwickelt. Die Desktop-Version steht also nicht im Fokus (sollte aber zumindest funktionell sein, wenn auch nicht besonders benutzerfreundlich).
 
-### 13.6 Lokal/Global
+### 13.6 Social-Features
 
-Für die Umsetzung der Applikation im Rahmen von PM4 ist keine globale Nutzung geplant. D.h. Nutzer können keine Rits oder Bewertungen von anderen Nutzern suchen. Dies aus ähnlichen Gründen wie beim Multilanguage Entscheid, so kann mehr Zeit für die Entwicklung von wichtigen Features aufgewendet werden.
+Für die Umsetzung der Applikation im Rahmen von PM4 sind keine Austausch/Social-Features eingeplant. D.h. Nutzer können keine Rits oder Bewertungen von anderen Nutzern suchen. Dies aus ähnlichen Gründen wie beim Multilanguage Entscheid, so kann mehr Zeit für die Entwicklung von wichtigen Features aufgewendet werden.
 
-### 13.7 Tags
+### 13.7 Tags (Klassifizierung Rits)
 
 In einem ersten Schritt werden die Tags als reine Strings implementiert. Dies erlaubt dem Team, mehr Zeit und Ressourcen für die Implementierung der Hauptfeatures Rits und Ratings zu verwenden. Diese Tags können zu einem späteren Zeitpunkt (vielleicht ausserhalb von PM4) mit einem konkreten Tagging System mit Tagvorschlägen umzubauen. Dies würde Probleme wie beispielsweise verschiedenen Schreibvarianten desselben Tags und bessere Tag Wartbarkeit lösen.
