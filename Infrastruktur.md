@@ -96,8 +96,13 @@ Die API ist anschliessend unter localhost:8000 verfügbar.
 ### Frontend einrichten
 _Den **frontend-Ordner** mit einer IDE öffnen (Empfehlung: WebStorm)_
 
-Das Frontend lässt sich mit folgendem Command starten: `ng serve`.
+Das Frontend lässt sich mit folgendem Command starten: `npm run start`.
 Das Frontend ist anschliessend unter localhost:4200 verfügbar.
+
+### Frontend testen
+
+- normal testing (Browser UI) `npm run test`
+- Headles (wie auf github actions/sonarqube) `npm run test:ci`
 
 ## DB-Dump lokal aufsetzen
 ### Dump abholen
