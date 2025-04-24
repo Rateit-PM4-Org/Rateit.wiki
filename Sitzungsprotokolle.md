@@ -419,6 +419,8 @@ Abwesend:
 ## Agenda
 - Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
 - Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
+- Was ist der Stand von rateit.tech? (Samuel)
+- Wann Termin mit Sprachdozentin? (Samuel)
 
 ## Notizen
 
