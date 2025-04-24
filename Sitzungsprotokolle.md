@@ -402,6 +402,7 @@ Was kann verbessert werden?
 ## Ziele
 - Landingpage bis nächstes Review
 
+----
 # Sitzungsprotokoll - Weekly Sprint 4
 Datum: 24.04.2025
 
@@ -421,7 +422,7 @@ Abwesend:
 	- Kleinere Blocker mit Barcode scanning (Nicolas)
 - Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
 	- Review durchführen (Samuel)
-	- Planung in Ticket **[Link]** (Samuel)
+	- Planung in Ticket (https://github.com/Rateit-PM4-Org/Rateit/issues/272) (Samuel)
 - Was ist der Stand von rateit.tech? (Samuel)
 	- Design bereit, Inhalt und Screenshots noch zu tun
 - Wann Termin mit Sprachdozentin? (Samuel)
@@ -439,3 +440,36 @@ Abwesend:
 - Landing page Inhalt (Pascal, Fabio)
 - Issues von Iteration 4 abgeschlossen (Samuel, Michèle, Micha, Achille, Nicolas)
 
+----
+# Sitzungsprotokoll - Weekly Sprint 5
+Datum: 1.5.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
+### Retrospektive Sprint 4
+
+Was wurde erreicht?
+
+Was hat gut funktioniert?
+
+Was kann verbessert werden?
+
+### Sonstiges
+
+## Fragerunde
+
+## Ziele
+
+---
