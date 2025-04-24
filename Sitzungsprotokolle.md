@@ -422,7 +422,7 @@ Abwesend:
 	- Kleinere Blocker mit Barcode scanning (Nicolas)
 - Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
 	- Review durchführen (Samuel)
-	- Planung in Ticket (https://github.com/Rateit-PM4-Org/Rateit/issues/272) (Samuel)
+	- Planung in Ticket [Review Iteration 4/5 #272](https://github.com/Rateit-PM4-Org/Rateit/issues/272) (Samuel)
 - Was ist der Stand von rateit.tech? (Samuel)
 	- Design bereit, Inhalt und Screenshots noch zu tun
 - Wann Termin mit Sprachdozentin? (Samuel)
