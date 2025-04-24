@@ -421,6 +421,7 @@ Abwesend:
 - Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
 - Was ist der Stand von rateit.tech? (Samuel)
 - Wann Termin mit Sprachdozentin? (Samuel)
+- Stand design Entscheidungen? (Samuel)
 
 ## Notizen
 
