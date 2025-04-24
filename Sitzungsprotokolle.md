@@ -363,7 +363,7 @@ Abwesend:
 - Durchführung Review (Micha, Fabio)
 
 ----
-# Sitzungsprotokoll - Weekly Sprint 4
+# Sitzungsprotokoll - Retrospektive Sprint 3/Planning Sprint 4
 Datum: 17.04.2025
 
 Teilnehmer*innen:
@@ -402,7 +402,7 @@ Was kann verbessert werden?
 ## Ziele
 - Landingpage bis nächstes Review
 
-# Sitzungsprotokoll - Weekly Sprint 5
+# Sitzungsprotokoll - Weekly Sprint 4
 Datum: 24.04.2025
 
 Teilnehmer*innen:
@@ -417,6 +417,8 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+- Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
+- Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
 
 ## Notizen
 
