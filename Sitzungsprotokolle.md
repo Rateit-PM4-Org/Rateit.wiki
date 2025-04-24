@@ -418,13 +418,24 @@ Abwesend:
 
 ## Agenda
 - Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
+	- Kleinere Blocker mit Barcode scanning (Nicolas)
 - Vorgaben nächstes Review durchgehen und einplanen (gemäss Dozent-Teams) (Achille)
+	- Review durchführen (Samuel)
+	- Planung in Ticket **[Link]** (Samuel)
 - Was ist der Stand von rateit.tech? (Samuel)
+	- Design bereit, Inhalt und Screenshots noch zu tun
 - Wann Termin mit Sprachdozentin? (Samuel)
+	- noch nicht gesetzt. Pascal ist mit Frau Schnatz in Kontakt.
 - Stand design Entscheidungen? (Samuel)
+	- steht soweit (Nicolas bleibt in Verantwortung, dies aktuell zu halten)
 
 ## Notizen
+- Nächstes Meeting 1.5, 10:00
+- Micha zieht um, weniger Verfügbarkeit diese Woche
 
 ## Fragerunde
 
 ## Ziele
+- Landing page Inhalt (Pascal, Fabio)
+- Issues von Iteration 4 abgeschlossen (Samuel, Michèle, Micha, Achille, Nicolas)
+
