@@ -457,6 +457,9 @@ Abwesend:
 
 ## Agenda
 
+- kann sich jemand um einen schönen Datensatz an Rits und ratings kümmern? für testing und demo (Samuel)
+- decision logs: haben wir security issues welche wir im MVP ignorieren? (Samuel)
+
 ## Notizen
 ### Retrospektive Sprint 4
 
