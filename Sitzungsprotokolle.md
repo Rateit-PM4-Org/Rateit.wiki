@@ -463,6 +463,7 @@ Abwesend:
 - decision logs: haben wir security issues welche wir im MVP ignorieren? (Samuel)
 - aktuell ist das deployment auf k8s-cluster nicht möglich (Docker-Images können nicht gepullt werden, bei Support gemeldet). Bitte alle jeweils in das Issues #291 neue Merges erfassen, und was genau getestet werden muss, sobalds wieder live ist (Achille)
 - Backlog Grooming/Festsetzung MVP was noch gemacht werden muss (Achille)
+- Software-Guidebook: einplanen bei jemandem (Achille)
 - Iteration 5 Planning (Achille)
 
 
