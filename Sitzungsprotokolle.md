@@ -459,29 +459,46 @@ Abwesend:
 
 - Iteration 4 Review (Achille)
 - Stand Landingpage (Achille)
+	- Text vorhanden, dem Team präsentiert (Pascal)
 - kann sich jemand um einen schönen Datensatz an Rits und ratings kümmern? für testing und demo (Samuel)
+	- ab nächster Woche umsetzen (Pascal)
 - decision logs: haben wir security issues welche wir im MVP ignorieren? (Samuel)
+	- nein
 - aktuell ist das deployment auf k8s-cluster nicht möglich (Docker-Images können nicht gepullt werden, bei Support gemeldet). Bitte alle jeweils in das Issues #291 neue Merges erfassen, und was genau getestet werden muss, sobalds wieder live ist (Achille)
 - Backlog Grooming/Festsetzung MVP was noch gemacht werden muss (Achille)
+	- in Team besprochen
 - Software-Guidebook: einplanen bei jemandem (Achille)
+	- Änderungen sind mit "TODO" markiert
+	- Issue erstellt
 - Iteration 5 Planning (Achille)
+	- in Team besprochen
 
 
 ## Notizen
 ### Retrospektive Sprint 4
 
 Was wurde erreicht?
+- Offene Tasks wurden umgesetzt
+	- Löschen Rits und Ratings
+	- Landingpage Text definiert
+	- Backend Barcodes auf Rits hinzufügen
 
 Was hat gut funktioniert?
+- Deadlines gut gesetzt und eingehalten
 
 Was kann verbessert werden?
 - PR-Merge: Wir sollten Sqash-Merge verwenden, damit unsere Git-History übersichtlicher wird.
+	- Featurebranches nur einmal in Stage mergebar
 
 ### Sonstiges
+- Homepage ansprechender gestalten
+	- Issue erstellt
 
 ## Fragerunde
 
 ## Ziele
+- Decision Log: Password Reset notieren (Nicolas)
+- Issues gemäss GitHub
 
 ---
 # Sitzungsprotokoll - Weekly Sprint 5
