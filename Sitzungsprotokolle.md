@@ -441,7 +441,7 @@ Abwesend:
 - Issues von Iteration 4 abgeschlossen (Samuel, Michèle, Micha, Achille, Nicolas)
 
 ----
-# Sitzungsprotokoll - Weekly Sprint 5
+# Sitzungsprotokoll - Retrospektive Sprint 4/Planning Sprint 5
 Datum: 1.5.2025
 
 Teilnehmer*innen:
@@ -457,8 +457,14 @@ Abwesend:
 
 ## Agenda
 
+- Iteration 4 Review (Achille)
+- Stand Landingpage (Achille)
 - kann sich jemand um einen schönen Datensatz an Rits und ratings kümmern? für testing und demo (Samuel)
 - decision logs: haben wir security issues welche wir im MVP ignorieren? (Samuel)
+- aktuell ist das deployment auf k8s-cluster nicht möglich (Docker-Images können nicht gepullt werden, bei Support gemeldet). Bitte alle jeweils in das Issues #291 neue Merges erfassen, und was genau getestet werden muss, sobalds wieder live ist (Achille)
+- Backlog Grooming/Festsetzung MVP was noch gemacht werden muss (Achille)
+- Iteration 5 Planning (Achille)
+
 
 ## Notizen
 ### Retrospektive Sprint 4
@@ -468,6 +474,7 @@ Was wurde erreicht?
 Was hat gut funktioniert?
 
 Was kann verbessert werden?
+- PR-Merge: Wir sollten Sqash-Merge verwenden, damit unsere Git-History übersichtlicher wird.
 
 ### Sonstiges
 
@@ -476,3 +483,26 @@ Was kann verbessert werden?
 ## Ziele
 
 ---
+# Sitzungsprotokoll - Weekly Sprint 5
+Datum: 08.05.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+
+## Notizen
+
+
+## Fragerunde
+
+## Ziele
