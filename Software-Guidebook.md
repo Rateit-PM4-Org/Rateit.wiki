@@ -100,7 +100,17 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 
 ## 5. Verwendete Prinzipien
 
+### Code-Prinzipien
+TODO: Mit Team durchgehen
+Folgende Prinzipien sollen bei der Entwicklung in diesem Projekt angewendet werden:
+- DRY (Don't Repeat Yourself): Code soll möglichst nicht dupliziert werden, bzw. gemeinsame Logiken sollen abstrahiert werden.
+- Hohe Kohäsion und minimale Kopplung: Klassen/Methoden sollen über eine möglichts kleine Schnittstelle kommunizieren und genau EINEM bestimmten Zweck dienen.
+- Schichtenmodell: In Views (REST-Controller API oder Frontend-Komponenten) soll keine Businesslogic vorhanden sein. Die Businesslogic gehört in eine dedizierte Service-Schicht (API: Service-Singleton-Klassen, Frontend: Service-Komponenten)
+- ORM: In der API soll für die Datenbank Spring-Data als ORM durchwegs verwendet werden (über POJO-Entitäten, Repository-Interfaces)
+- Fehlerhandling REST-API: Jegliche Fehler auf API-Ebene sollen standardisiert über die Schnittstelle zurückgemeldet werden, damit im Frontend entsprechend gehandelt werden kann.
+
 ### Definition of Ready
+Definiert, was eine User-Story alles beinhalten muss, bevor sie implementiert werden kann:
 - Die User Story ist vollständig beschrieben.
 - Das Ziel oder der erwartete Nutzen der User Story ist klar formuliert.
 - Der Kontext der User Story und potenzielle Abhängigkeiten sind nachvollziehbar dokumentiert.
@@ -108,6 +118,7 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 - Das Team hat eine klare Vorstellung, was beim Review präsentiert werden soll.
 
 ### Definition of Done
+Definiert, wann eine User Story als abgeschlossen gilt:
 - Die User Story ist vollständig umgesetzt und erfüllt die definierten Akzeptanzkriterien.
 - Der Code wurde von mindestens einem weiteren Teammitglied geprüft (Vier-Augen-Prinzip).
 - Alle neuen und geänderten Funktionen wurden umfassend getestet (Unit- und Integrationstests).
@@ -122,7 +133,7 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 
 ### Architekturübersicht
 
-Die Architektur der Bewertungsplattform "Rateit" basiert auf einer containerisierten Microservice-Architektur, die auf einer Kubernetes-Plattform betrieben wird. Die Anwendung ist in drei zentrale Komponenten unterteilt: Frontend, Backend und Datenbank. Die Bereitstellung erfolgt über eine CI/CD-Pipeline mit GitHub Workflows und ArgoCD. Ziel ist eine hohe Verfügbarkeit, Skalierbarkeit und einfache Wartbarkeit.
+Die Architektur der Bewertungsplattform "Rateit" basiert auf einer containerisierten Microservice-Architektur. Die Anwendung ist in drei zentrale Container unterteilt: Frontend, Backend und Datenbank.
 
 #### Frontend
 
@@ -136,8 +147,33 @@ Das Backend ist eine REST-API, die mit SpringBoot und Java umgesetzt wird. Gradl
 
 Die Plattform nutzt MongoDB als dokumentenbasierte NoSQL-Datenbank zur Speicherung von Bewertungen und Nutzerinformationen. MongoDB bietet Flexibilität bei der Speicherung strukturierter und unstrukturierter Daten. Die Datenbank ist in einem eigenen Docker-Container gekapselt und persistent über ein Kubernetes PVC (Persistent Volume Claim) gesichert. Regelmässige Backups werden über CronJobs auf einem separaten Volume erstellt.
 
-### CI/CD und Deployment
+### C4-Diagramm
 
+Das C4-Diagramm dient zur Visualisierung der Systemarchitektur und bietet eine mehrstufige Darstellung der Komponenten und deren Interaktionen.
+
+- **Level 1: Kontextdiagramm:** Stellt die Interaktion zwischen den Hauptakteuren und dem System dar. Es zeigt, wie Nutzer\*innen, externe Systeme und die Anwendung miteinander verbunden sind.
+- **Level 2: Containerdiagramm:** Zeigt die internen Container des Systems und deren Kommunikation. Es beschreibt die Container (Frontend, Backend, Datenbank) und deren Schnittstellen sowie die Infrastruktur zur Bereitstellung der Anwendung.
+    
+Die Detailinformationen zu den einzelnen Container und deren Verbindungen sind direkt im Diagramm vermerkt.
+
+![Rateit_C4 drawio](https://github.com/user-attachments/assets/f72d38a3-678d-4f64-8c71-e85ee4ba4ea7)
+
+## 7. Externe Schnittstellen
+### Mail-Provider-Integration
+TODO: Anbindung beschreiben/dokumentieren
+
+## 8. Code
+Kann man für unsere Applikation voraussichtlich weglassen
+## 9. Data
+TODO: hier wäre ein kleines Daten/Domänenmodell nicht schlecht (Entity-Relationship-Diagram)
+
+## 10. Infrastructure Architecture
+Die Applikation wird in einem Kubernetes Cluster der ZHAW zur Verfügung gestellt.
+Jeder Container wird hierbei als Deployment mitsamt Service und Ingress bereitgestellt.
+
+TODO: mit Infrastruktur-Seite ausfüllen und mit nächstem Kapitel überarbeiten
+
+### CI/CD und Deployment
 Die CI/CD-Pipeline setzt auf GitHub Workflows und ArgoCD zur Automatisierung. GitHub Workflows führen Unit-Tests, Integrations-Tests und Code-Analysen (SonarCloud) für das Frontend und Backend aus. Nach erfolgreichem Testlauf werden Docker-Images erstellt und in die entsprechenden Umgebungen (Stage/Produktion) ausgerollt.
 
 - **CI-Workflows:** Testen die API (Java) und das Frontend (Angular) bei jedem Push auf die geschützten Branches `main` und `stage`.
@@ -145,7 +181,6 @@ Die CI/CD-Pipeline setzt auf GitHub Workflows und ArgoCD zur Automatisierung. Gi
 - **Branch Protection:** Nur nach erfolgreichem CI-Test dürfen Änderungen auf die geschützten Branches gemerged werden.
     
 ### Kubernetes-Deployment
-
 Die Kubernetes-Umgebung enthält die folgenden Ressourcen:
 
 - **Deployments:** Für die API und das Frontend.
@@ -153,28 +188,9 @@ Die Kubernetes-Umgebung enthält die folgenden Ressourcen:
 - **CronJobs:** Für regelmässige Backups der Datenbank.
 - **Services und Ingress:** Zur Exposition der Webanwendung und zur Zugänglichkeit der API.
 - **ArgoCD:** Synchronisiert die Cluster-Konfiguration mit dem Repository, um den aktuellen Stand der Anwendungen sicherzustellen.
-    
-
-### C4-Diagramm
-
-Das C4-Diagramm dient zur Visualisierung der Systemarchitektur und bietet eine mehrstufige Darstellung der Komponenten und deren Interaktionen.
-
-- **Level 1: Kontextdiagramm:** Stellt die Interaktion zwischen den Hauptakteuren und dem System dar. Es zeigt, wie Nutzer\*innen, externe Systeme und die Anwendung miteinander verbunden sind.
-- **Level 2: Containerdiagramm:** Zeigt die internen Komponenten des Systems und deren Kommunikation. Es beschreibt die Container (Frontend, Backend, Datenbank) und deren Schnittstellen sowie die Infrastruktur zur Bereitstellung der Anwendung.
-    
-Die Detailinformationen zu den einzelnen Komponenten und deren Verbindungen sind direkt im Diagramm vermerkt.
-
-![Rateit_C4 drawio](https://github.com/user-attachments/assets/f72d38a3-678d-4f64-8c71-e85ee4ba4ea7)
-
-## 7. Externe Schnittstellen
-
-## 8. Code
-
-## 9. Data
-
-## 10. Infrastructure Architecture
 
 ## 11. Installation
+TODO: mit Infrastruktur-Seite ausfüllen und mit vorherigem Kapitel überarbeiten
 
 ## 12. Operation und Support
 
