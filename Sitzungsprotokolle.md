@@ -516,7 +516,8 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
-
+- Sprach-Produkt Stand
+- Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
 
 ## Notizen
 
