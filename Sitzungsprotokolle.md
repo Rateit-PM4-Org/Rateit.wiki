@@ -507,6 +507,43 @@ Datum: 08.05.2025
 Teilnehmer*innen:
 - Achille Hünenberger
 - Fabio Huber
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+- Micha Mettler
+
+## Agenda
+- Sprach-Produkt Stand
+	- Inhaltlich komplett
+	- Graphiken noch zu erledigen (Fabio, Pascal)
+	- Meet the Team Kapitel noch zu befüllen (Fabio, Pascal)
+- Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
+	- Arbeit zugewiesen, siehe Kanban Board (Samuel, Micha, Michèle, Nicolas)
+
+## Notizen
+- Abgaben klären (Samuel bei Retro)
+- Stage läuft wieder
+
+## Fragerunde
+- Wie sieht die Demo aus?
+	- Fabio und Pascal bereiten vor
+	- Plan: alle stehen vorne
+
+## Ziele
+- Barcode für Retro abgeschlossen
+- Homebildschirm Userflow verbessert
+- Tagvorschläge implementiert
+
+---
+# Sitzungsprotokoll - Retrospektive Sprint 5
+Datum: 15.05.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
 - Micha Mettler
 - Michèle Berger
 - Nicolas Zillig
@@ -516,11 +553,20 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
-- Sprach-Produkt Stand
-- Wie siehts aus mit den Tasks. Hat jeder noch Arbeit? Gibts Blocker? (Achille)
 
 ## Notizen
+### Retrospektive Sprint 4
 
+Was wurde erreicht?
+
+
+Was hat gut funktioniert?
+
+
+Was kann verbessert werden?
+
+
+### Sonstiges
 
 ## Fragerunde
 
