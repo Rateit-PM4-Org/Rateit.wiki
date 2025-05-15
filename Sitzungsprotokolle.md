@@ -545,32 +545,38 @@ Teilnehmer*innen:
 - Achille Hünenberger
 - Fabio Huber
 - Micha Mettler
-- Michèle Berger
 - Nicolas Zillig
 - Pascal Küng
 - Samuel Kreyenbühl
 
 Abwesend:
+- Michèle Berger
 
 ## Agenda
-- Kurzer Überblick Landing-Page/Präsentation
+- Kurzer Überblick Landing-Page/Präsentation (Pascal, Fabio)
 - Unbedingt testen und Bugs reporten (Achille)
+	- Jeder im Team nutzt App und reportet Bugs
 - Planung Iteration 6 und danach (Achille)
+	- Issues zugewiesen (Team, Zuweisung in Kanban Board)
 
 ## Notizen
 ### Retrospektive Sprint 5
 
 Was wurde erreicht?
-
+- Barcodescanning fertig
+- Filter/Suchfunktionen fertig
+- "Feature-ready" für Demo
 
 Was hat gut funktioniert?
-
+- Barcode Update/Create Rit gut strukturiert
 
 Was kann verbessert werden?
-
+- soweit gut
 
 ### Sonstiges
 
 ## Fragerunde
 
 ## Ziele
+- Teammitglied Titel definieren (Pascal, Fabio)
+- Fotos zur Verfügung stellen (Team)
