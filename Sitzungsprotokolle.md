@@ -580,3 +580,28 @@ Was kann verbessert werden?
 ## Ziele
 - Teammitglied Titel definieren (Pascal, Fabio)
 - Fotos zur Verfügung stellen (Team)
+- Applikation testen, Bugs erfassen (Team)
+
+---
+# Sitzungsprotokoll - Weekly Sprint 6
+Datum: 22.05.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
+
+## Fragerunde
+
+## Ziele
+
