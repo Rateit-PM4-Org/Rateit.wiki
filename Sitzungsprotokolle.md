@@ -538,7 +538,7 @@ Abwesend:
 - Tagvorschläge implementiert
 
 ---
-# Sitzungsprotokoll - Retrospektive Sprint 5
+# Sitzungsprotokoll - Retrospektive Sprint 5/Planning Sprint 6
 Datum: 15.05.2025
 
 Teilnehmer*innen:
@@ -553,9 +553,12 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+- Kurzer Überblick Landing-Page/Präsentation
+- Unbedingt testen und Bugs reporten (Achille)
+- Planung Iteration 6 und danach (Achille)
 
 ## Notizen
-### Retrospektive Sprint 4
+### Retrospektive Sprint 5
 
 Was wurde erreicht?
 
