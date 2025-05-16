@@ -295,7 +295,7 @@ Ausnahme:
 - [https://rateit.pm4.init-lab.ch/](https://rateit.pm4.init-lab.ch/)
 - [https://backups-rateit.pm4.init-lab.ch/](https://backups-rateit.pm4.init-lab.ch/)
 
-### 10.3 CI/CD
+### 10.4 CI/CD
 
 #### GitOps (ArgoCD)
 
