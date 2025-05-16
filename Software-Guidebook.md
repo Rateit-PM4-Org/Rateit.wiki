@@ -162,7 +162,9 @@ Wird verwendet, um Mails aus dem Backend an Nutzer zu senden. Die Schnittstelle 
 
 ## 8. Data
 Alle Daten der Applikation werden in MongoDB durch das Backend verwaltet. Es gilt folgendes Entity-Relationship-Modell:
-TODO: hier wäre ein kleines Daten/Domänenmodell nicht schlecht (Entity-Relationship-Diagram) => Samuel
+
+![Rateit_ERD](https://github.com/user-attachments/assets/a6462d71-2aa1-4506-9493-896aea84011a)
+
 
 ## 9. Infrastructure Architecture
 Folgende Infrastruktur und Dienste werden für dieses Projekt verwendet:
