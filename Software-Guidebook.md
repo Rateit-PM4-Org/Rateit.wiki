@@ -191,9 +191,7 @@ Folgende Infrastruktur und Dienste werden für dieses Projekt verwendet:
 
 Die Applikation kann vollständig über Docker-Container lokal zum Laufen gebracht werden. Hierzu folgende Anleitung:
 
-#### Lokale Entwicklungsumgebung aufbauen
-
-**Voraussetzungen**
+#### Voraussetzun**gen**
 
 - Docker
 - IDE (Empfehlung: WebStorm oder VSCode für Frontend, IntelliJ IDEA für Backend)
