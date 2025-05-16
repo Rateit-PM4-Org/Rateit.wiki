@@ -68,18 +68,14 @@ Folgende Funktionen sind optional und können in einer späteren Version hinzuge
 * Integration mit externen Quellen: Ergänzung der persönlichen Bewertungen mit externen Daten (z. B. Produktrezensionen von Onlineshops).
 * Statistische Einblicke: Nutzer\*innen können analysieren, welche Kategorien sie am häufigsten bewerten und welche Produkte sich als besonders positiv oder negativ erwiesen haben.
 
-### Wann ist es ein Erfolg? Welche quantifizierbaren Ziele müssen erreicht werden?
-
-_TBD_ (Da müemer nomel zämä diskutiere :))
-
 ## 3. Qualitätsattribute
 
 Die Qualität unserer Bewertungsplattform wird anhand der folgenden nicht-funktionalen Anforderungen sichergestellt:
 
 * Benutzerfreundlichkeit: Die Anwendung soll eine intuitive und einfache Bedienung bieten. Nutzer\*innen sollen ohne lange Einarbeitung in der Lage sein, Produkte schnell zu bewerten und zu durchsuchen.
-* Leistungsfähigkeit: Die Plattform soll auch bei einer grossen Anzahl von Bewertungen performant bleiben **_(genaue Zahl für Messbarkeit TBD)_**
+* Leistungsfähigkeit: Die Plattform soll auch bei einer grossen Anzahl von Bewertungen performant bleiben. Das Laden der Rits sollte maximal 1 Sekunde dauern.
 * Skalierbarkeit: Da die Plattform langfristig erweitert werden kann, muss die Architektur so gestaltet sein, dass sie eine steigende Anzahl an Nutzer\*innen sowie Bewertungen bewältigen kann.
-* Sicherheit: Datenschutz ist essenziell, insbesondere da persönliche Bewertungen gespeichert werden. _**(Wie wollen/können wir dies sicherstellen? Falls nicht, nehme ich es raus)**_
+* Sicherheit: Datenschutz ist essenziell, insbesondere da persönliche Bewertungen gespeichert werden.
 * Datenintegrität: Bewertungen und Produktinformationen müssen konsistent gespeichert werden. Änderungen an bestehenden Bewertungen dürfen nur durch die jeweiligen Nutzer\*innen erfolgen.
 * Zuverlässigkeit: Die Plattform soll eine Verfügbarkeit von mindestens 99 % gewährleisten, sodass alle jederzeit auf ihre Bewertungen zugreifen können.
 * Erweiterbarkeit: Die Architektur muss so flexibel gestaltet sein, dass in Zukunft neue Funktionen, wie z. B. das Teilen von Bewertungen oder zusätzliche Filteroptionen, einfach integriert werden können.
@@ -101,7 +97,6 @@ Diese Beschränkungen beeinflussen massgeblich die Architektur, die Technologiea
 ## 5. Verwendete Prinzipien
 
 ### Code-Prinzipien
-TODO: Mit Team durchgehen
 Folgende Prinzipien sollen bei der Entwicklung in diesem Projekt angewendet werden:
 - DRY (Don't Repeat Yourself): Code soll möglichst nicht dupliziert werden, bzw. gemeinsame Logiken sollen abstrahiert werden.
 - Hohe Kohäsion und minimale Kopplung: Klassen/Methoden sollen über eine möglichts kleine Schnittstelle kommunizieren und genau EINEM bestimmten Zweck dienen.
@@ -160,67 +155,163 @@ Die Detailinformationen zu den einzelnen Container und deren Verbindungen sind d
 
 ## 7. Externe Schnittstellen
 ### Mail-Provider-Integration
-TODO: Anbindung beschreiben/dokumentieren
+Wird verwendet, um Mails aus dem Backend an Nutzer zu senden. Die Schnittstelle ist dabei so konzipiert, dass ein beliebiger Mailprovider, der das Protokoll unterstützt, mittels Konfiguration angebunden werden kann.
+- Protokoll: SMTP mit Basic Auth Authentifizierung
+- Verantwortlich: Samuel (inkl. Verwaltung Zugangsdaten beim Mailprovider).
+- Synchron
 
-## 8. Code
-Kann man für unsere Applikation voraussichtlich weglassen
-## 9. Data
-TODO: hier wäre ein kleines Daten/Domänenmodell nicht schlecht (Entity-Relationship-Diagram)
+## 8. Data
+Alle Daten der Applikation werden in MongoDB durch das Backend verwaltet. Es gilt folgendes Entity-Relationship-Modell:
+TODO: hier wäre ein kleines Daten/Domänenmodell nicht schlecht (Entity-Relationship-Diagram) => Samuel
 
-## 10. Infrastructure Architecture
-Die Applikation wird in einem Kubernetes Cluster der ZHAW zur Verfügung gestellt.
-Jeder Container wird hierbei als Deployment mitsamt Service und Ingress bereitgestellt.
+## 9. Infrastructure Architecture
+Folgende Infrastruktur und Dienste werden für dieses Projekt verwendet:
+- Kubernetes-Cluster der ZHAW: Zur Bereitstellung der Applikation
+- Github-Cloud: Verwaltung des Codes/Deployment-Definitionen, Projektmanagement, CI/CD-Pipeline
+- ArgoCD: Im Cluster der ZHAW zur Verfügung gestellt, CD anhand GitOps
+- SonarCloud: Statische Code-Analyse in CI-Pipeline
+- Dependabot: Dependency-Management, Vulnerability Scanner
 
-TODO: mit Infrastruktur-Seite ausfüllen und mit nächstem Kapitel überarbeiten
+## 10. Installation
+### 10.1 Lokales Deployment
+Die Applikation kann vollständig über Docker-Container lokal zum Laufen gebracht werden. Hierzu folgende Anleitung:
+# Lokale Entwicklungsumgebung aufbauen
 
-### CI/CD und Deployment
-Die CI/CD-Pipeline setzt auf GitHub Workflows und ArgoCD zur Automatisierung. GitHub Workflows führen Unit-Tests, Integrations-Tests und Code-Analysen (SonarCloud) für das Frontend und Backend aus. Nach erfolgreichem Testlauf werden Docker-Images erstellt und in die entsprechenden Umgebungen (Stage/Produktion) ausgerollt.
+## Voraussetzungen
+- Docker
+- IDE
+- Node.js (Überprüfen der Installation mit Command: `node -v`)
+- Angular (Überprüfen der Installation mit Command: `ng version`)
 
-- **CI-Workflows:** Testen die API (Java) und das Frontend (Angular) bei jedem Push auf die geschützten Branches `main` und `stage`.
-- **CD-Workflows:** Aktualisieren die Docker-Images und verteilen diese auf die Produktions- und Staging-Umgebungen.
-- **Branch Protection:** Nur nach erfolgreichem CI-Test dürfen Änderungen auf die geschützten Branches gemerged werden.
-    
-### Kubernetes-Deployment
-Die Kubernetes-Umgebung enthält die folgenden Ressourcen:
 
-- **Deployments:** Für die API und das Frontend.
-- **StatefulSets:** Für die MongoDB-Datenbank.
-- **CronJobs:** Für regelmässige Backups der Datenbank.
-- **Services und Ingress:** Zur Exposition der Webanwendung und zur Zugänglichkeit der API.
-- **ArgoCD:** Synchronisiert die Cluster-Konfiguration mit dem Repository, um den aktuellen Stand der Anwendungen sicherzustellen.
+## Setup
 
-## 11. Installation
-TODO: mit Infrastruktur-Seite ausfüllen und mit vorherigem Kapitel überarbeiten
+_Git-Repo vollständig clonen_
 
-## 12. Operation und Support
+### Docker-Setup: Externe Komponenten
+In **infrastructure/docker** das **docker-compose-dev.yaml** ausführen mit Docker (`docker compose -f docker-compose-dev.yaml up`)
 
-## 13. Entscheidungs-Logbuch
+Das Compose-File richtet alle benötigten nicht selbst-entwickelten Komponenten ein:
+- MongoDB: verfügbar unter localhost:27017, Zugangsdaten root/test
+- MongoExpress (Webclient für MongoDB): verfügbar unter localhost:8081
+
+### API einrichten
+_Den **api-Ordner** mit einer IDE öffnen (Empfehlung: IntelliJ)_  
+
+Die API lässt sich mit folgendem Gradle-Task im Dev-Modus starten: `bootRun`.  
+Hier müssen noch zusätzlich die beiden Profiles dev und default ins environment eingeplegt werden: SPRING_PROFILES_ACTIVE=dev,default  
+Die API ist anschliessend unter localhost:8000 verfügbar.
+
+### Angular installieren
+- Folgende Commands ausführen:
+`npm install -g @angular/cli`
+`npm install -g @ionic/cli`
+- Überprüfen der Installation mit Command: `ng version`
+
+### Frontend einrichten
+_Den **frontend-Ordner** mit einer IDE öffnen (Empfehlung: WebStorm)_
+
+Das Frontend lässt sich mit folgendem Command starten: `npm run start`.
+Das Frontend ist anschliessend unter localhost:4200 verfügbar.
+
+### Frontend testen
+
+- normal testing (Browser UI) `npm run test`
+- Headles (wie auf github actions/sonarqube) `npm run test:ci`
+
+## DB-Dump lokal aufsetzen
+### Dump abholen
+Unter folgenden URL's sind die Dumps verfügbar (werden jeweils alle 30min. erstellt und nach 7 Tagen gelöscht):
+- https://stage-backups-rateit.pm4.init-lab.ch/db/
+- https://backups-rateit.pm4.init-lab.ch/db/
+
+Die URL's sind passwortgeschützt: falls es vergessen wurde bei Achille melden.
+Dump kann direkt im Browser heruntergeladen werden und dann im Ordner infrastructure/docker/dumps platziert werden.
+### Dump mit Docker auf DB spielen
+ACHTUNG: Die DB muss am laufen sein im Docker.
+Mittels folgendem CMD kann das Dump erneut reingespielt werden, in infrastructure/docker ausführen (ACHTUNG es werden alle Daten gelöscht und überschrieben): `docker compose -f .\docker-compose-dev.yaml up mongo-import-dump`
+
+### 10.2 Kubernetes Deployment
+Das Deployment wird über Kubernetes-Resourcen sichergestellt aus dem Ordner infrastructure/kubernetes:
+- base: Basis-Definition
+- production: Anpassungen/Patches für die Production-Umgebung
+- staging: Anpassungen/Patches für die Staging-Umgebung
+
+Ziel ist die möglichst vollständige Definition in diesen Files damit das Deployment reproduzierbar ist.
+Es ist z.B. also nicht möglich die DB manuell zu bearbeiten auf den Live-Umgebungen.
+Ausnahme:
+- Secrets müssen manuell verwaltet werden direkt im Cluster (da diese nicht im Git-Repo sein dürfen).
+
+## Base
+- api: Beinhaltet ein Deployment+Service+Ingress für die API
+- backup_access: Stellt die Backups aus backup_pvc im Web mit Auth zur Verfügung
+- backup_db_job: CronJob, um die DB zu backupen auf backup_pvc
+- db: Beinhaltet ein StatefulSet+Service für die DB. Persistent über ein PVC.
+- frontend: Beinhaltet ein Deployment+Service+Ingress für das Frontend
+- kustomization: Führt alle Files zusammen und definiert ConfigMaps (Env-Variablen)
+
+## Staging
+- Patches: Images für API/Frontend auf Tag stage, URL-Anpassungen  
+URL's:
+- https://stage-api-rateit.pm4.init-lab.ch/
+- https://stage-frontend-rateit.pm4.init-lab.ch/
+- https://stage-backups-rateit.pm4.init-lab.ch/
+
+## Production
+- Patches: Images für API/Frontend auf Tag stage, URL-Anpassungen  
+URL's:
+- https://api-rateit.pm4.init-lab.ch/
+- https://rateit.pm4.init-lab.ch/
+- https://backups-rateit.pm4.init-lab.ch/
+
+Im wesentlichen wird anhand zweier Projekte im ArgoCD der aktuelle Stand auf dem Main/Stage-Branch synchronisiert.  
+Änderungen an den Umgebungen werden durch ArgoCD automatisch angewendet.  
+Es werden jedoch keine Resourcen standardmässig gelöscht (dies kann man manuell übers Dashboard dann ausführen: https://argocd.pm4.init-lab.ch/
+
+### 11.1 CI&CD
+Folgende Workflows können wiederverwendet werden:
+- module-docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository.
+- module-angular-test: Testet eine Angular Applikation. Aktuell Jasmin + SonarScanner (mit Report am Schluss).
+- module-java-test: Testet eine Gradle-Applikation: mit SonarCloud + JaCoCo Coverage + Testresultate am Schluss.
+
+Die folgenden Jobs sind aktuell aktiv:
+- api-CD: Triggert alle CD-Workflows für die API (auf Push main/stage). Aktuell: docker-image build/push (einmal für push stage/main).
+- frontend-CD: Triggert alle CD-Workflows für die API (auf Push main/stage). Aktuell: docker-image build/push (einmal für push stage/main).
+- api-CI: Triggert CI-Workflows für API (auf Push main/stage + Pull-Requests auf main/stage). Aktuell java-test auf api-Folder.
+- frontend-CI: Triggert CI-Workflows fürs Frontend (auf Push main/stage + Pull-Requests auf main/stage). Aktuell angular-test auf frontend-Folder.
+
+Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen fehlerfrei laufen müssen). Beim Merge werden dann die neuen Docker-Images erstellt.
+
+## 11. Operation und Support
+
+
+## 12. Entscheidungs-Logbuch
 Im folgenden Kapitel sind wichtige Entscheidungen erfasst, die als Team in Sitzungen besprochen und im Verlauf des Projektes bestimmt wurden.
-### 13.1. Frontend-Technologie
+### 12.1. Frontend-Technologie
 
 Für das Frontend wurde sich für Typescript mit Angular entschieden. Dafür gab es verschiedene Gründe. Zum einen sind alle Teammitglieder mit Javascript vertraut, dementsprechend ist die Sprache Typescript als Weiterentwicklung von Javascript für das gesamte Team gut verständlich. Angular bietet als Framework gute Voraussetzungen für ein modernes Frontend. Ausserdem hat ein Teammitglied bereits einiges an Erfahrung mit Angular gesammelt und kann somit als Experte den Rest des Teams unterstützen.
 Um das Design des UIs möglichst mobile-first gestalten zu können, wird Ionic als Component-Library eingesetzt.
 
-### 13.2. Backend-Technologie
+### 12.2. Backend-Technologie
 
 Im Backend wird Java mit dem Springboot Framework als API genutzt. Es wurden noch über andere Sprachen dafür diskutiert, u.A Python, aber da ein Teammitglied bereits einige Erfahrung mit Springboot hat und es sehr gut mit Angular im Frontend vereinbar ist, konnte diese Entscheidung relativ schnell gefällt werden.
 
-### 13.3. Datenbank-Technologie
+### 12.3. Datenbank-Technologie
 
 Für die genutzte Datenbank wurde sich für eine nicht-relationale Datenbank entschieden, da die gespeicherten Daten des RateIt-Projektes keine wirklichen relationalen Abhängigkeiten haben (oder zumindest eher wenige). Dementsprechend wurde sich für eine Datenspeicherung mit MongoDB entschieden, da sich diese Technologie gut dafür eignet, JSON-Dateien zu speichern und einfach zu handhaben ist.
 
-### 13.4. Multilanguage-Support
+### 12.4. Multilanguage-Support
 
 Aktuell wird die Applikation nur mit englischen Texten umgesetzt und wird keine Multilanguage Funktionalitäten besitzen. Dies wurde entschieden, um mehr Zeit für die Implementierung anderer Features zu haben. Die Nutzung der App in mehreren Sprachen kann nachträglich ohne viel Aufwand eingebaut werden.
 
-### 13.5 Mobile-First Web Application
+### 12.5 Mobile-First Web Application
 
 Da die Applikation in Zukunft hauptsächlich auf mobilen Geräten laufen soll (z.B um beim Einkauf eine eigene Bewertung eines Produktes nachzuschauen), ist sie Mobile-First. In einem ersten Schritt wird die Applikation dementsprechend als Web-Applikation mit einem Mobile kompatiblen Frontend entwickelt. Die Desktop-Version steht also nicht im Fokus (sollte aber zumindest funktionell sein, wenn auch nicht besonders benutzerfreundlich).
 
-### 13.6 Social-Features
+### 12.6 Social-Features
 
 Für die Umsetzung der Applikation im Rahmen von PM4 sind keine Austausch/Social-Features eingeplant. D.h. Nutzer können keine Rits oder Bewertungen von anderen Nutzern suchen. Dies aus ähnlichen Gründen wie beim Multilanguage Entscheid, so kann mehr Zeit für die Entwicklung von wichtigen Features aufgewendet werden.
 
-### 13.7 Tags (Klassifizierung Rits)
+### 12.7 Tags (Klassifizierung Rits)
 
 In einem ersten Schritt werden die Tags als reine Strings implementiert. Dies erlaubt dem Team, mehr Zeit und Ressourcen für die Implementierung der Hauptfeatures Rits und Ratings zu verwenden. Diese Tags können zu einem späteren Zeitpunkt (vielleicht ausserhalb von PM4) mit einem konkreten Tagging System mit Tagvorschlägen umzubauen. Dies würde Probleme wie beispielsweise verschiedenen Schreibvarianten desselben Tags und bessere Tag Wartbarkeit lösen.
