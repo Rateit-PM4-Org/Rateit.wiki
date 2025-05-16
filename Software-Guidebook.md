@@ -285,7 +285,10 @@ Die folgenden Jobs sind aktuell aktiv:
 Main/Stage sind geschützt und können erst mit einem Pull-Request geändert werden (bei denen die CI-Automatisierungen fehlerfrei laufen müssen). Beim Merge werden dann die neuen Docker-Images erstellt.
 
 ## 11. Operation und Support
-
+Im Kubernetes-Cluster sind folgende Tools verwendbar, um Probleme zu Laufzeit zu identifizieren:
+- ArgoCD: hier kann überprüft werden, ob das Deployment auf dem Cluster korrekt funktioniert hat sowie einzelne Neustarts von Pods auslösen. Auch sind aktuelle Logs einsehbar. 
+- Mittels folgendem Sublink kann der aktuelle verwendete Commit-Stand im Deployment überprüft werden: DOMAIN/tabs/build-info
+- Datenbank-Dumps für das diagnostizieren von Problemen können gemäss vorheriger Anleitung heruntergeladen und lokal eingespielt werden.
 
 ## 12. Entscheidungs-Logbuch
 Im folgenden Kapitel sind wichtige Entscheidungen erfasst, die als Team in Sitzungen besprochen und im Verlauf des Projektes bestimmt wurden.
