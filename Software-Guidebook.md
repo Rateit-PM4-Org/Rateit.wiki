@@ -173,7 +173,7 @@ Wird verwendet, um Mails aus dem Backend an Nutzer zu senden. Die Schnittstelle 
 
 Alle Daten der Applikation werden in MongoDB durch das Backend verwaltet. Es gilt folgendes Entity-Relationship-Modell:
 
-![Rateit_ERD](https://github.com/user-attachments/assets/694863ad-25c2-41ce-addd-cf85c12811ea)
+![Rateit_ERD drawio](https://github.com/user-attachments/assets/f118136b-7f90-4997-a3c0-3dbc54f8ed3a)
 
 
 ## 9. Infrastructure Architecture
