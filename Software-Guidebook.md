@@ -264,11 +264,13 @@ URL's:
 - https://rateit.pm4.init-lab.ch/
 - https://backups-rateit.pm4.init-lab.ch/
 
+### 11.1 CI&CD
+#### GitOps (ArgoCD)
 Im wesentlichen wird anhand zweier Projekte im ArgoCD der aktuelle Stand auf dem Main/Stage-Branch synchronisiert.  
 Änderungen an den Umgebungen werden durch ArgoCD automatisch angewendet.  
 Es werden jedoch keine Resourcen standardmässig gelöscht (dies kann man manuell übers Dashboard dann ausführen: https://argocd.pm4.init-lab.ch/
 
-### 11.1 CI&CD
+#### 11.1.2 Github Workflows
 Folgende Workflows können wiederverwendet werden:
 - module-docker-image-build-push: Buildet ein Docker image und pusht es zu ghcr.io-Repository.
 - module-angular-test: Testet eine Angular Applikation. Aktuell Jasmin + SonarScanner (mit Report am Schluss).
