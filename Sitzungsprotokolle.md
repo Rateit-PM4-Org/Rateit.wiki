@@ -598,6 +598,7 @@ Teilnehmer*innen:
 Abwesend:
 
 ## Agenda
+- Micha: JavaDoc Ja/Nein (https://github.com/Rateit-PM4-Org/Rateit/issues/342) => in Decision Logs festhalten
 
 ## Notizen
 
