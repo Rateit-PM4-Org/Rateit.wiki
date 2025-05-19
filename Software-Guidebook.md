@@ -365,3 +365,8 @@ In einem ersten Schritt werden die Tags als reine Strings implementiert. Dies er
 ### 12.8 Barcode Library
 
 TODO
+
+### 12.9 API REST Endpoints
+
+Die API Endpoints wurden auf REST umgeschrieben, um einen einheitlichen, verbreiteten Standard zu haben, der auch für zukünftige Anforderungen skalierbar ist. Ausserdem sind sie beginnend mit /api/, damit man weiss, ob es sich um API oder Frontend URLs handelt.
+
