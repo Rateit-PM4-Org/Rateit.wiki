@@ -599,6 +599,9 @@ Abwesend:
 
 ## Agenda
 - Micha: JavaDoc Ja/Nein (https://github.com/Rateit-PM4-Org/Rateit/issues/342) => in Decision Logs festhalten
+- Was ist bei NoTech noch offen? (Achille)
+- Was wollen wir alles noch aufräumen? (Achille)
+- Wie sollen wir mit Meetings weiterfahren? (Achille)
 
 ## Notizen
 
