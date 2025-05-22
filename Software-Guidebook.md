@@ -364,7 +364,7 @@ In einem ersten Schritt werden die Tags als reine Strings implementiert. Dies er
 
 ### 12.8 Barcode Library
 
-TODO
+Bei der Barcode Library wurden die beiden Optionen QuaggaJS und Capacitor diskutiert. Da die aktuelle Capacitor Library aber nur auf mobile native funktioniert, wurde sich für QuaggaJS entschieden. QuaggaJS ist Open Source und kann gut in einer Web App implementiert werden. Dies entspricht exakt dem Umfang dieses Projektes und ist zusätzlich kostenlos.
 
 ### 12.9 API REST Endpoints
 
