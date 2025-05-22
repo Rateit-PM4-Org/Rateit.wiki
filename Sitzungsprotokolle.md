@@ -592,20 +592,59 @@ Teilnehmer*innen:
 - Micha Mettler
 - Michèle Berger
 - Nicolas Zillig
-- Pascal Küng
 - Samuel Kreyenbühl
 
 Abwesend:
+- Pascal Küng
 
 ## Agenda
 - Was ist bei NoTech noch offen? (Achille)
+	- Abschlusspräsi in Arbeit (Pascal)
+	- Landingpage in Arbeit (Fabio)
 - Wie sollen wir mit Meetings weiterfahren? (Achille)
+	- 29.5 Meeting durchführen, danach schauen
 - Was wollen wir alles noch aufräumen? (Achille)
+	- Refactorings (Micha)
 - Micha: JavaDoc Ja/Nein (https://github.com/Rateit-PM4-Org/Rateit/issues/342) => in Decision Logs festhalten
+	- Klassen dokumentieren (Micha)
+	- public Methoden dokumentieren, ausser Getter (Micha)
 
 ## Notizen
 
 ## Fragerunde
 
 ## Ziele
+	- Abschlusspräsi fertig bis 25.5 (Pascal)
+	- Landingpage fertig bis 29.5 (Fabio)
 
+---
+# Sitzungsprotokoll - Retrospektive Sprint 6/Planning Sprint 7
+Datum: 29.05.2025
+
+Teilnehmer*innen:
+- Achille Hünenberger
+- Fabio Huber
+- Micha Mettler
+- Michèle Berger
+- Nicolas Zillig
+- Pascal Küng
+- Samuel Kreyenbühl
+
+Abwesend:
+
+## Agenda
+
+## Notizen
+### Retrospektive Sprint 5
+
+Was wurde erreicht?
+
+Was hat gut funktioniert?
+
+Was kann verbessert werden?
+
+### Sonstiges
+
+## Fragerunde
+
+## Ziele
