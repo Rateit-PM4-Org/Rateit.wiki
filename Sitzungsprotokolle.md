@@ -614,8 +614,8 @@ Abwesend:
 ## Fragerunde
 
 ## Ziele
-	- Abschlusspräsi fertig bis 25.5 (Pascal)
-	- Landingpage fertig bis 29.5 (Fabio)
+- Abschlusspräsi fertig bis 25.5 (Pascal)
+- Landingpage fertig bis 29.5 (Fabio)
 
 ---
 # Sitzungsprotokoll - Retrospektive Sprint 6/Planning Sprint 7
@@ -624,27 +624,21 @@ Datum: 29.05.2025
 Teilnehmer*innen:
 - Achille Hünenberger
 - Fabio Huber
-- Micha Mettler
 - Michèle Berger
 - Nicolas Zillig
 - Pascal Küng
 - Samuel Kreyenbühl
 
 Abwesend:
+- Micha Mettler
 
 ## Agenda
 
 ## Notizen
-### Retrospektive Sprint 5
-
-Was wurde erreicht?
-
-Was hat gut funktioniert?
-
-Was kann verbessert werden?
-
-### Sonstiges
+- Präsentation inhaltlich fertig
 
 ## Fragerunde
 
 ## Ziele
+- Präsentierende haben ihre Folien bis 20.6 angepasst (Achille, Samuel, Pascal, Michèle, Nicolas)
+
